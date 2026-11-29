@@ -1,18 +1,18 @@
 {
- "last_run": "2026-11-28T21:03:30+00:00",
+ "last_run": "2026-11-29T21:22:24+00:00",
  "last_report": {
   "sources": {
-   "HF Daily Papers": 44,
-   "arXiv": 271,
+   "HF Daily Papers": 0,
+   "arXiv": 0,
    "OpenAI": 0,
-   "Google Research": 1,
+   "Google Research": 0,
    "Microsoft Research": 0,
-   "Hugging Face blog": 7
+   "Hugging Face blog": 4
   },
-  "fetched": 258,
-  "new": 162,
-  "added": 60,
-  "ai_scored": 49,
+  "fetched": 4,
+  "new": 0,
+  "added": 0,
+  "ai_scored": 0,
   "on_page": 2041
  },
  "papers": {
