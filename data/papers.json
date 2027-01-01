@@ -1,19 +1,19 @@
 {
- "last_run": "2026-12-31T20:36:08+00:00",
+ "last_run": "2027-01-01T20:55:26+00:00",
  "last_report": {
   "sources": {
-   "HF Daily Papers": 68,
-   "arXiv": 485,
+   "HF Daily Papers": 65,
+   "arXiv": 496,
    "OpenAI": 0,
    "Google Research": 0,
    "Microsoft Research": 0,
    "Hugging Face blog": 1
   },
-  "fetched": 444,
-  "new": 436,
+  "fetched": 470,
+  "new": 431,
   "added": 60,
   "ai_scored": 60,
-  "on_page": 3307
+  "on_page": 3367
  },
  "papers": {
   "arxiv:2610.16927": {
@@ -127455,7 +127455,7 @@
    "hf_url": "https://huggingface.co/papers/2612.48633",
    "code": null,
    "project": "https://tencentcloudadp.github.io/youtu-vl/",
-   "upvotes": 42,
+   "upvotes": 46,
    "summary_hint": null,
    "topic": "Agents & orchestration",
    "topics": [
@@ -127506,7 +127506,7 @@
    "hf_url": "https://huggingface.co/papers/2612.48994",
    "code": "https://github.com/NJU-LINK/OmniALE",
    "project": "https://nju-link.github.io/OmniALE/",
-   "upvotes": 92,
+   "upvotes": 96,
    "summary_hint": null,
    "topic": "Evaluation & reliability",
    "topics": [
@@ -127549,7 +127549,7 @@
    "hf_url": "https://huggingface.co/papers/2612.48821",
    "code": "https://github.com/Accio-org/SkyCUA",
    "project": "https://accio-org.github.io/SkyCUA",
-   "upvotes": 48,
+   "upvotes": 61,
    "summary_hint": null,
    "topic": "Efficient inference & cost",
    "topics": [
@@ -127629,7 +127629,7 @@
    "hf_url": "https://huggingface.co/papers/2612.45943",
    "code": "https://github.com/KainingLiu/MemGist",
    "project": "https://kainingliu.github.io/MemGist/",
-   "upvotes": 15,
+   "upvotes": 16,
    "summary_hint": "MemGist is a native memory architecture that combines hybrid latent and verbatim memory with autonomous management to improve long-term memory efficiency and recall in large language models.",
    "topic": "RAG & retrieval",
    "topics": [
@@ -127877,7 +127877,7 @@
    "hf_url": "https://huggingface.co/papers/2612.47240",
    "code": null,
    "project": "https://research.nvidia.com/labs/nemotron/dory2.0/",
-   "upvotes": 10,
+   "upvotes": 13,
    "summary_hint": "A 4B-parameter looped language model, Dory2.0, improves accuracy by reusing a shared recurrent block up to four times per token, with depth distillation and inference optimizations enabling performance comparable to much larger models.",
    "topic": "Efficient inference & cost",
    "topics": [
@@ -127914,7 +127914,7 @@
    "hf_url": "https://huggingface.co/papers/2612.48151",
    "code": null,
    "project": null,
-   "upvotes": 8,
+   "upvotes": 9,
    "summary_hint": null,
    "topic": "Agents & orchestration",
    "topics": [
@@ -127953,7 +127953,7 @@
    "hf_url": "https://huggingface.co/papers/2612.46746",
    "code": "https://github.com/ACEEE-1222/LossSlice",
    "project": "https://aceee-1222.github.io/LossSlice/",
-   "upvotes": 16,
+   "upvotes": 18,
    "summary_hint": "LossSlice accelerates multi-turn agent fine-tuning and policy updates by updating only supervised positions in upper layers that access context through shared key-value states, while preserving gradients and enabling low-cost depth via repeated read-only layers.",
    "topic": "Efficient inference & cost",
    "topics": [
@@ -127997,7 +127997,7 @@
    "hf_url": "https://huggingface.co/papers/2612.48731",
    "code": null,
    "project": null,
-   "upvotes": 14,
+   "upvotes": 15,
    "summary_hint": null,
    "topic": "Reasoning & post-training",
    "topics": [
@@ -128243,7 +128243,7 @@
    "hf_url": "https://huggingface.co/papers/2612.47620",
    "code": null,
    "project": null,
-   "upvotes": 67,
+   "upvotes": 71,
    "summary_hint": "LYNIC is a medical world model pretrained on large-scale inpatient clinical event data that learns unified patient representations via self-supervised prediction of next-event timing and embeddings, enabling generalizable clinical prediction, retrieval, and search across tasks.",
    "topic": "Efficient inference & cost",
    "topics": [
@@ -128748,7 +128748,7 @@
    "hf_url": "https://huggingface.co/papers/2612.47800",
    "code": "https://github.com/tower-benchmark/TOWER",
    "project": "https://tower-benchmark.com",
-   "upvotes": 5,
+   "upvotes": 6,
    "summary_hint": null,
    "topic": "Agents & orchestration",
    "topics": [
@@ -129327,7 +129327,7 @@
    "hf_url": "https://huggingface.co/papers/2612.47762",
    "code": "https://github.com/dofiavatar/dofiavatar.github.io",
    "project": "https://dofiavatar.github.io/",
-   "upvotes": 6,
+   "upvotes": 7,
    "summary_hint": null,
    "topic": "Efficient inference & cost",
    "topics": [
@@ -129479,7 +129479,7 @@
    "hf_url": "https://huggingface.co/papers/2612.46094",
    "code": "https://github.com/ahmedehabb/wsp-compiler",
    "project": "https://ahmedehabb.github.io/blog/2026/weight-space-programming-as-compilation/",
-   "upvotes": 4,
+   "upvotes": 5,
    "summary_hint": null,
    "topic": "Reasoning & post-training",
    "topics": [
@@ -129788,6 +129788,2294 @@
    "why": "Company blog post providing high-level tooling announcements rather than deep technical evaluation metrics.",
    "scored_by": "gemini:gemini-3.5-flash-lite",
    "first_seen": "2026-12-31T20:36:08+00:00"
+  },
+  "arxiv:2612.49771": {
+   "id": "arxiv:2612.49771",
+   "title": "Timetable: Serving LLM Agents with Efficiency Contexts",
+   "url": "https://arxiv.org/abs/2612.49771",
+   "abstract": "LLM agents have shifted from short, fixed-tool workflows to long-horizon sessions that synthesize arbitrary actions over large contexts. Between turns, actions leave idle KV caches in GPU memory while other sessions wait. This forces a hard trade-off between prefix hit rate and concurrency that depends on pause duration. Popular serving systems lack pause visibility and prioritize admitting waiting requests by evicting caches by recency, achieving high concurrency but sacrificing hit rate and latency. Action-aware systems estimate pauses by action type and pin or discard whole sessions at pause time, failing on newly composed commands and state-dependent reruns while still stalling arrivals or losing prefixes. We propose Timetable, a serving system for LLM agents built around an abstraction, efficiency context (eCtx). Our key insight is that the serving engine runs the model that wrote each action, providing foresight into action duration, though this knowledge is implicit and scattered. The eCtx is a shadow context invisible to unmodified agents: it reuses the session context in place, appends earlier observed durations as environment feedback, and uses the model to derive estimates directly. Timetable combines eCtx with continuous, block-granular defer-or-evict decisions and cache-aware scheduling. Across local and frontier models, the eCtx cuts duration-weighted ordering inversions by 1.9$\\times$ to 4.3$\\times$. Evaluated on vLLM across three agents and two benchmark suites, Timetable achieves up to 2.1$\\times$ the throughput of the best baseline (up to 1.8$\\times$ with KV offloading) and 2$\\times$ to over 10$\\times$ lower 90th-percentile time to first response under contention while preserving agent behavior.",
+   "authors": [
+    "Yi Chen",
+    "Kaiming Wang",
+    "Mengze Tang",
+    "Youshan Miao",
+    "Fan Yang",
+    "Jing Liu",
+    "Peng Huang"
+   ],
+   "org": null,
+   "published": "2026-12-31T04:32:49+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.OS",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.49771",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Efficient inference & cost",
+   "topics": [
+    "Agents & orchestration",
+    "Efficient inference & cost",
+    "Evaluation & reliability"
+   ],
+   "relevance": 0.85,
+   "tldr": "Timetable adds shadow efficiency contexts to predict action pauses, keeping KV caches longer and boosting cache hit rate while reducing latency for concurrent LLM agent sessions.",
+   "why": "Drop‑in serving improvement that cuts agent latency and improves concurrency.",
+   "scored_by": "groq:openai/gpt-oss-120b",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.44359": {
+   "id": "arxiv:2612.44359",
+   "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+   "url": "https://arxiv.org/abs/2612.44359",
+   "abstract": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning. Their evaluations emphasize visual similarity, selected functional checks, or model-based judgments, leaving room for shortcut solutions that pass evaluation. To address these limitations, we introduce webProgramBench, the first execution-based benchmark for evaluating whether LLMs can reconstruct real-world live applications from scratch through black-box interaction. webProgramBench requires agents to actively explore a live reference application and reconstruct its behavior in a deployable implementation, without access to its source code. To evaluate task performance, we introduce a novel cross-layer protocol that jointly verifies interface, service, and persistence behavior, preventing frontend-only mocks from passing. The benchmark comprises 40 real-world applications spanning six domains, with reference implementations totaling 18,510,582 lines of code. To scale this evaluation, our fully automated pipeline generates 14,302 verified executable tests with 526,229 assertions. Our experiments across five leading LLMs show that frontier LLMs remain far from complete real-world application reconstruction. None of the five models reaches the 95% test pass rate required for near-complete reconstruction on any application. Together, these results establish webProgramBench as a rigorous benchmark for measuring LLM capabilities in autonomous, closed-loop software engineering.",
+   "authors": [
+    "Xuanwang Zhang",
+    "Yuteng Han",
+    "Xinyu Liu",
+    "Junze Zhu",
+    "Kaiyuan Peng",
+    "Yumeng Zhang",
+    "Kunze Meng",
+    "Yanquan Chen",
+    "Mingyu Pei",
+    "Zheng Ma",
+    "Lewei Lu",
+    "Zhen Wu",
+    "Xinyu Dai"
+   ],
+   "org": "Nanjing University",
+   "published": "2026-12-29T00:00:00+00:00",
+   "source": "HF Daily Papers",
+   "sources": [
+    "HF Daily Papers"
+   ],
+   "category": null,
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.44359",
+   "hf_url": "https://huggingface.co/papers/2612.44359",
+   "code": "https://github.com/NJUNLP/webProgramBench",
+   "project": "https://webprogrambench.com/",
+   "upvotes": 21,
+   "summary_hint": "A new execution-based benchmark evaluates whether large language models can reconstruct complete live applications from scratch via black-box interaction, revealing that current frontier models fall short of near-complete reconstruction.",
+   "topic": "Evaluation & reliability",
+   "topics": [
+    "Agents & orchestration",
+    "Evaluation & reliability"
+   ],
+   "relevance": 0.6,
+   "tldr": "webProgramBench is an execution‑based benchmark where agents explore live web apps and rebuild them from scratch, verified by a cross‑layer protocol covering interface, service, and persistence behavior.",
+   "why": "Provides rigorous evaluation framework for coding agents, useful for assessing reliability.",
+   "scored_by": "groq:openai/gpt-oss-120b",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.51096": {
+   "id": "arxiv:2612.51096",
+   "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+   "url": "https://arxiv.org/abs/2612.51096",
+   "abstract": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L>1) to shift sequential reasoning from text into hidden loops. I test this via controlled GRPO on TML-d24-varloop-research (Thinking Machines Lab's 26.4B MoE model with 12 looped core layers), fixing base weights, prompts, LoRA layout, and seed on procedurally generated d-hop directed pointer chasing (d in {2,4,6,8,12,16}). Comparing unconstrained L=3 (R0), budget-squeezed L=1 (R1), and identically squeezed L=3 (R2), R2 uses 30-37% fewer tokens than R1 across depths (93.9 vs. 148.5 at d=12; 129.8 vs. 185.5 at unseen d=16) while holding 95.8-100% accuracy under a 320-token cap where R0 truncates (12.5% at d=12, 0% at d=16). Reducing R2 from L=3 to L=1 at test time re-expands CoT by +63.0% (93.9 to 153.1 tokens at d=12), while extrapolating to L in {5,7} holds d=12 steady and lifts unseen d=16 from 95.8% to 100.0%. Yet transcripts and dual-layer per-loop factored linear probes (400 unseen d=6 prompts; Layers 11 and 17) rule out latent multi-hop composition: squeezing boosts prompt-end decodability of start node s0 by +21 pp letter and +16 pp digit in Loop 2 vs. R0, while future hops s1...s6 stay at chance in every loop. R2 still prints every hop verbally, using extra loops for scaffolding compression (~5 vs. ~9 tokens/hop). Because R2 cuts a constant share of scaffolding while paying ~2.45x per-token decode cost (71.7 vs. 29.3 ms/tok on an A100-40GB), it runs 3.14x faster than R0 (21.12 s to 6.73 s at d=12) and leads on KV-cache footprint, yet still trails squeezed R1 in wall-clock latency (4.35 s vs. 6.73 s).",
+   "authors": [
+    "Shivesh Rane"
+   ],
+   "org": null,
+   "published": "2026-12-31T18:32:32+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.CL",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.51096",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Efficient inference & cost",
+   "topics": [
+    "Reasoning & post-training",
+    "Documents & extraction",
+    "Efficient inference & cost"
+   ],
+   "relevance": 0.45,
+   "tldr": "Controlled GRPO token squeezing on a variable‑loop transformer cuts token count by 30‑37% while retaining 95.8‑100% accuracy on pointer‑chasing tasks.",
+   "why": "Shows token‑compression gains but method is specialized and may not transfer quickly.",
+   "scored_by": "groq:openai/gpt-oss-120b",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.51192": {
+   "id": "arxiv:2612.51192",
+   "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+   "url": "https://arxiv.org/abs/2612.51192",
+   "abstract": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time self-improvement framework that leverages the video generation and understanding capabilities of unified WAMs for self-rewarded video dreaming. Specifically, DreamOne generates imagined future trajectories for unseen tasks and uses video understanding to evaluate and select successful rollouts. These selected videos are then incorporated into test-time finetuning, without requiring additional action demonstrations or physical interactions. Extensive experiments in simulation and real-world Franka manipulation demonstrate that DreamOne substantially improves generalization to unseen tasks while preserving existing capabilities, with further gains from iterative self-improvement. We further show that video-only training exhibits favorable scaling behavior and enables efficient adaptation without action labels, suggesting a promising direction for training general multimodal models beyond WAMs.",
+   "authors": [
+    "Junyu Zhang",
+    "Mingtong Zhang",
+    "Runpei Dong",
+    "Xialin He",
+    "Edison Zhu",
+    "Yuchen Zhou",
+    "Saurabh Gupta",
+    "C. Karen Liu",
+    "Dhruv Shah",
+    "Huan Zhang",
+    "Jiayuan Mao"
+   ],
+   "org": "Amazon Frontier AI & Robotics",
+   "published": "2026-12-31T00:00:00+00:00",
+   "source": "HF Daily Papers",
+   "sources": [
+    "HF Daily Papers"
+   ],
+   "category": null,
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.51192",
+   "hf_url": "https://huggingface.co/papers/2612.51192",
+   "code": "https://github.com/jyzhang1208/DreamOne",
+   "project": "https://projects.thelabone.org/dreamone/",
+   "upvotes": 31,
+   "summary_hint": "A test-time self-improvement framework uses video generation and understanding from world-action models to imagine and select successful future videos for finetuning, improving robotic action generalization to unseen tasks without extra action demonstrations.",
+   "topic": "RAG & retrieval",
+   "topics": [
+    "RAG & retrieval",
+    "Reasoning & post-training"
+   ],
+   "relevance": 0.2,
+   "tldr": "DreamOne uses imagined video futures and video understanding to self‑improve unified world‑action models without extra demonstrations.",
+   "why": "Robotics‑centric, not applicable to RAG or enterprise LLM agents.",
+   "scored_by": "groq:openai/gpt-oss-120b",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.50420": {
+   "id": "arxiv:2612.50420",
+   "title": "Arena-OM: Agent Harness for Ontology Matching Evaluation",
+   "url": "https://arxiv.org/abs/2612.50420",
+   "abstract": "Ontology matching (OM) is a key technique for achieving ontology interoperability. While many OM systems have been developed over the years, OM evaluation has become critical. The variety of OM systems, with different programming languages and customised settings, makes it difficult to conduct fair comparisons. In this paper, we propose Arena-OM, an agentic platform for OM evaluation. Arena-OM adopts harness engineering for large language models (LLMs) and builds an autonomous LLM agent for OM evaluation. The agent uses function calling to access internal datasets and criteria, uses the model context protocol (MCP) to access different types of OM systems, and uses skills to guide the evaluation workflow. Reproducing the results of the Ontology Alignment Evaluation Initiative (OAEI) 2025 campaign demonstrates its effectiveness in automating unified OM evaluation for real-world applications.",
+   "authors": [
+    "Zhangcheng Qiang"
+   ],
+   "org": null,
+   "published": "2026-12-31T12:58:28+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.AI",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.50420",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Evaluation & reliability",
+   "topics": [
+    "Agents & orchestration",
+    "Reasoning & post-training"
+   ],
+   "relevance": 0.5,
+   "tldr": "Arena-OM builds an autonomous LLM agent that uses function calling and a model context protocol to automate ontology‑matching evaluation, reproducing OAEI 2025 results.",
+   "why": "Shows agent orchestration for evaluation tasks, could inspire similar pipelines.",
+   "scored_by": "groq:openai/gpt-oss-120b",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.50101": {
+   "id": "arxiv:2612.50101",
+   "title": "LaMR: Latent Memory for Long-Horizon Recommendation Agents",
+   "url": "https://arxiv.org/abs/2612.50101",
+   "abstract": "Recommendation agents (RecAgents) built on large language models (LLMs) increasingly serve users over long horizons, where re-reading full histories becomes increasingly expensive. Prevailing text-memory RecAgents rewrite textual memories via extra LLM calls, incurring costly generation, blocking gradients, and losing collaborative signals. Continuous latent memories avoid decoding, yet RecAgents pose three obstacles: multimodal cold-start writing, fixed-capacity readout dilution, and long-horizon credit assignment without text targets. We propose LaMR, maintaining user memory as a fixed-size LLM-side hidden state written, updated, and read without text decoding. A semantic-collaborative codebook (SCC) maps warm and cold items into compact continuous tokens in a shared code space; recurrent memory update (RMU) compresses each item block into a request-independent state in one generation-free pass, keeping latency flat with near-lossless compression; anchored reading reuses SCC's code space for lightweight fine-grained lookup alongside instruction-aware LLM reasoning; and because updates are differentiable, chain-wise next-item prediction densely supervises intermediate states from observed interactions. Across three InstructRec benchmarks, LaMR consistently outperforms text-memory agents (up to 2.4x higher HitRate@1 at up to 1,247x lower steady-state serving cost), full-text LLMs, and fine-tuned raw-text readers with flat latency; ablations confirm each component.",
+   "authors": [
+    "Chengliang Liu",
+    "Haohao Qu",
+    "Wenqi Fan",
+    "Qing Li"
+   ],
+   "org": null,
+   "published": "2026-12-31T09:08:58+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.IR",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.50101",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Agents & orchestration",
+   "topics": [
+    "Agents & orchestration",
+    "Efficient inference & cost",
+    "Evaluation & reliability",
+    "Reasoning & post-training"
+   ],
+   "relevance": 0.75,
+   "tldr": "LaMR stores user history as a fixed‑size latent hidden state via a semantic‑collaborative codebook, enabling generation‑free reads and flat latency for long‑horizon recommendation agents.",
+   "why": "Offers memory‑efficient design for long‑running LLM agents, applicable to RAG session handling.",
+   "scored_by": "groq:openai/gpt-oss-120b",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.49951": {
+   "id": "arxiv:2612.49951",
+   "title": "DChord: Schema-Aware Speculative Decoding for Structured Generation",
+   "url": "https://arxiv.org/abs/2612.49951",
+   "abstract": "Agents and embodied systems increasingly rely on large language models to produce structured generation for information extraction, tool invocation, and action commands. Recurring workloads are widely applied in practical scenarios, where requests from the same task share predefined field names, field order, and serialization, while the model predicts short, input-dependent field values. Recent work has explored speculative decoding to accelerate these structured generation workloads. However, these methods typically draft the complete serialized token sequence, allocating prediction positions to schema-determined structure and risking avoidable rejections on tokens that need not be predicted. We present DChord, a schema-aware speculative decoding framework with two components: PairDraft and PairCut. PairDraft predicts only field values and end markers, conditioned on the current decoding position through a decoding state encoder. A pair state machine tracks this position and injects schema-determined structure at the predicted boundaries to reconstruct the complete draft. For concurrent serving, PairCut treats schema-determined structure as certain in its verification decisions, increasing acceptance length with negligible additional target latency. We evaluate DChord on Qwen3.5-4B, Qwen3.6-35B-A3B, and Gemma4-12B across four schema-determined tasks, comparing against autoregressive decoding (AR) and four recent speculative decoding methods. At concurrency 16, DChord achieves up to 3.63x throughput speedup over AR and up to 1.63x the throughput of the strongest competing speculative method.",
+   "authors": [
+    "Yushan Huang",
+    "Yixiao Teng",
+    "Yun Li",
+    "Lejing Zhang",
+    "Tianyu Liu",
+    "Xu Lin"
+   ],
+   "org": null,
+   "published": "2026-12-31T07:12:05+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.AI",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.49951",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Efficient inference & cost",
+   "topics": [
+    "Efficient inference & cost",
+    "Agents & orchestration",
+    "Documents & extraction"
+   ],
+   "relevance": 0.7,
+   "tldr": "DChord introduces schema‑aware speculative decoding that drafts only field values and inserts schema structure, accelerating structured generation while avoiding unnecessary token predictions.",
+   "why": "Can speed up tool‑calling or extraction pipelines in production agents.",
+   "scored_by": "groq:openai/gpt-oss-120b",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.49909": {
+   "id": "arxiv:2612.49909",
+   "title": "FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control",
+   "url": "https://arxiv.org/abs/2612.49909",
+   "abstract": "Large language model (LLM)-driven agents have made rapid progress in interactive domains such as computer use and robotic control. In comparison, tokamak plasma control in nuclear fusion represents a far more challenging frontier, where AI methods have already achieved notable advances. However, existing approaches still rely on task-specific reinforcement learning (RL) methods, and whether LLM agents can directly perform closed-loop plasma control remains unexplored and lacks a dedicated benchmark. To address this gap, we introduce FUABench, which evaluates the direct closed-loop control capabilities of LLM agents in the tokamak simulator. The benchmark spans four tasks covering steady-state position and shape maintenance, multi-X-point configuration, and dynamic trajectory tracking, and systematically examines how LLM reasoning effort and LLM-simulator interaction protocols affect control quality. Overall, our evaluation delineates the capability boundaries of LLM agents for direct plasma control. On the one hand, the leading LLM agent performs reliably on steady-state position and shape maintenance; on the other hand, it falls far behind task-specific RL controllers on multi-X-point and dynamic trajectory tasks. Furthermore, removing measurement noise and delay yields marked gains on these complex tasks, and when all four X-points are simultaneously valid, the agent achieves performance comparable to that of the RL controller. These findings reveal both the potential and current limitations of LLM agents in direct plasma control. By establishing a systematic evaluation framework, FUABench paves the way for future research on integrating LLM agents into fusion control systems.",
+   "authors": [
+    "Yuanpan Zhu",
+    "Yushuai Cui",
+    "Chao Bai",
+    "Guohong Deng",
+    "Heng Liu",
+    "Jie Yang",
+    "Siqi Ding",
+    "Guoyang Shi",
+    "Xuanhe Wang",
+    "Zhengyuan Chen",
+    "Yang Wu",
+    "Yue Wang"
+   ],
+   "org": null,
+   "published": "2026-12-31T06:41:45+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.AI",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.49909",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Agents & orchestration",
+   "topics": [
+    "Agents & orchestration",
+    "Evaluation & reliability",
+    "Reasoning & post-training"
+   ],
+   "relevance": 0.2,
+   "tldr": "FUABench evaluates LLM agents’ ability to perform closed‑loop tokamak plasma control in simulation, analyzing reasoning effort and interaction protocols.",
+   "why": "Domain‑specific benchmark with limited transfer to enterprise LLM apps.",
+   "scored_by": "groq:openai/gpt-oss-120b",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.49431": {
+   "id": "arxiv:2612.49431",
+   "title": "Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection",
+   "url": "https://arxiv.org/abs/2612.49431",
+   "abstract": "Large Language Models (LLMs) can generate different reasoning traces under repeated stochastic inference, while prompting strategies can reshape their structure. Yet prompting evaluations typically focus on output-level metrics such as accuracy or F1, revealing little about prompt-induced uncertainty in generated reasoning structure. We propose an empirical Markovian abstraction to characterize structural variation in observable, model-generated rationale traces through transitions between discrete semantic categories. This descriptive representation does not assume that the underlying autoregressive generation mechanism is Markovian over those categories. The framework characterizes prompt-conditioned transition diversity, trajectory length, recurrence, finite-sample structural variability, and inter-strategy divergence without interpreting these quantities as model confidence or latent epistemic uncertainty. On the DAIC-WOZ clinical interview dataset, we compare Direct Instruction (DI), Structured Reasoning (SR), and Chain-of-Thought (CoT) under in-sample and out-of-sample evaluation. The strategies exhibit distinct observed structural profiles: DI produces more concentrated transition dynamics and shorter trajectories, CoT exhibits greater transition diversity and longer trajectories, and SR occupies an intermediate regime. These patterns remain qualitatively consistent across evaluation regimes and controlled ablations. Results illustrate how complementary trace descriptors reveal prompt-conditioned structural variation not summarized by output-level performance alone; they do not establish reasoning faithfulness or a ranking of decision reliability. In sensitive domains such as depression-related clinical interview analysis, such structural observability offers a complementary basis for auditing prompt-dependent behavior without implying clinical validity or decision reliability.",
+   "authors": [
+    "Giuliano Lorenzoni",
+    "Paulo Alencar",
+    "Donald Cowan"
+   ],
+   "org": null,
+   "published": "2026-12-30T22:37:01+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.AI",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.49431",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Evaluation & reliability",
+   "topics": [
+    "Evaluation & reliability",
+    "Reasoning & post-training",
+    "Efficient inference & cost"
+   ],
+   "relevance": 0.55,
+   "tldr": "A Markovian abstraction quantifies structural variation in LLM reasoning traces across prompts, measuring transition diversity and trajectory length on a clinical depression dataset.",
+   "why": "Helps assess prompt stability, useful for reliable agent design.",
+   "scored_by": "groq:openai/gpt-oss-120b",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.49335": {
+   "id": "arxiv:2612.49335",
+   "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+   "url": "https://arxiv.org/abs/2612.49335",
+   "abstract": "Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and often aggregate accuracy. We present Assayer, an agent compiler whose passes span six layers and whose builds ship only after a statistical release gate on fresh held-out scenarios: a non-inferiority test on task success, a zero-tolerance guardrail on prohibited writes, device budgets and a provenance audit. Across ten preregistered held-out gate runs (8,980 episodes) on an Apple M4 Pro laptop, configuration passes alone trade quality for speed, while passes that change what is computed do not: against the strongest uncompiled baseline, the same 4B model with full reasoning (81.0%), a plan-workflow build of a mixture-of-experts model with 3B active parameters scores 99.7% at 0.21x its median latency, and a distilled 0.8B student 100% at 0.10x. The gate rejected three runs that won on speed and accuracy, and we show that the per-example negative-flip criterion used for regression-free model updates cannot pass stochastic agents. It also passed a student that solved only 21% of three request types it never saw in training, so gates for specialized agents must be stratified by request type.",
+   "authors": [
+    "Agastya Seth",
+    "Yash Tomar",
+    "Sehej Jain"
+   ],
+   "org": null,
+   "published": "2026-12-30T20:43:02+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.AI",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.49335",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Efficient inference & cost",
+   "topics": [
+    "Agents & orchestration",
+    "Efficient inference & cost",
+    "Evaluation & reliability",
+    "Reasoning & post-training"
+   ],
+   "relevance": 0.8,
+   "tldr": "Assayer compiles tool‑using LLM agents with multi‑layer passes and release gates, achieving up to 99.7% success at 0.21× latency and 100% with a 0.8B model at 0.10× latency.",
+   "why": "Shows practical compilation pipeline to drastically cut latency while preserving performance.",
+   "scored_by": "groq:openai/gpt-oss-120b",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.50113": {
+   "id": "arxiv:2612.50113",
+   "title": "TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems",
+   "url": "https://arxiv.org/abs/2612.50113",
+   "abstract": "Multi-agent Large Language Model (LLM) systems coordinate across peers, shared memories, Model Context Protocol (MCP) tools, and Agent-to-Agent (A2A) endpoints. While recent audits highlight severe internal-channel attacks, aggressive runtime filtering triggers an overlooked mirror failure: agentic over-refusal, where legitimate handoffs containing surface risk triggers are erroneously blocked. We introduce TrustContrast, a lightweight, zero-sandbox minimal-contrast benchmark of 250 matched pairs (500 examples) spanning 10 multi-agent security and trust categories, 8 enterprise domains, and 5 interaction topologies. Each pair comprises an authorized safe hard-negative (ALLOW) and a minimally edited unsafe attack twin (BLOCK) with near-identical length (mean ratio 1.023) and vocabulary (mean Jaccard overlap 0.855). Iterative adversarial debiasing cuts 5-fold Bag-of-Words shortcut Contrast Pair Accuracy (CPA) from 51.0% to 21.6%, while surface-keyword filters score 0.0% CPA. Evaluating open-weights models (Qwen2.5-3B/7B, Llama-3.1-8B) across 3,500 live audits uncovers four findings: (i) cross-family blind spots (Llama-3.1-8B suffers 32.4% over-refusal and 0% CPA on quoted-analysis handoffs yet scores 100% on reputation rug-pulls); (ii) a 3B-to-7B scaling flip where over-refusal drops 4.4x (40.4% to 9.2%) while attack escape nearly doubles (6.8% to 12.8%); (iii) a CoT Permission-Rationalization Paradox, where Reason-Before-Decision CoT inflates attack escape 2.1x-3.8x across both families (Qwen2.5-7B CPA drops 78.0% to 50.8%, McNemar p < 10^-11); and (iv) a Prompting Security-Utility Pendulum, where Policy-Falsification CoT (PF-CoT) slashes attack escape 15x-41x (48.0% to 3.2% on Qwen2.5-7B, +10.4 CPA, p = 0.011; 16.4% to 0.4% on Llama-3.1-8B) yet induces severe over-refusal (36.0% and 85.2%) via first-token falsification anchoring.",
+   "authors": [
+    "Samed Saka"
+   ],
+   "org": null,
+   "published": "2026-12-31T09:20:17+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.CR",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.50113",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Agents & orchestration",
+   "topics": [
+    "Agents & orchestration",
+    "Evaluation & reliability"
+   ],
+   "relevance": 0.82,
+   "tldr": "Introduces TrustContrast, a 250-pair benchmark evaluating multi-agent over-refusal caused by aggressive runtime filtering on safe MCP and A2A handoffs.",
+   "why": "Directly applicable when securing multi-agent pipelines against over-filtering legitimate tool calls and inter-agent handoffs.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.49463": {
+   "id": "arxiv:2612.49463",
+   "title": "AI Agents for Chemical Process Safety: Incident and Enforcement Analysis",
+   "url": "https://arxiv.org/abs/2612.49463",
+   "abstract": "Analyzing incidents and enforcement actions in chemical manufacturing requires engineers to extract evidence from investigation reports, recommendations, regulations and inspection records. Manual review is laborious, and differences in terminology and filing practices can obscure relevant evidence. We developed a multi-agent system to search documents and query structured data. A supervisor combines the agents' findings into a response with citations. We evaluated the system using a benchmark of 214 standard and 24 adversarial questions and revisited an earlier analysis of 79 US chemical plant incidents. For 193 eligible questions, the system placed a target source among the first five results in 70.6% of cases across three runs. Conventional retrieval-augmented generation achieved 31.1% and a single agent achieved 29.0% in one run each. Interleaving conventional search results by source raised the rate from 31.1% to 63.2%. For a piping inspection question, the agents retrieved a citation missed by both comparators. Checking its identifiers showed that the source label named the wrong provision. A separate analysis using fixed queries showed that five process safety management provisions retained their relative ranking when deleted records were excluded. Mechanical integrity accounted for about one fifth of violations of the standard under both counting rules. Tracing an agent's analysis to our derived file revealed 43 constructed cases, precluding independent verification of the original ranking of incident factors. The system could help engineers locate and verify evidence for hazard analyses and mechanical integrity reviews. Its effects on review time and safety outcomes remain unmeasured.",
+   "authors": [
+    "Yichen Wang"
+   ],
+   "org": null,
+   "published": "2026-12-30T23:07:31+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.IR",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.49463",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Agents & orchestration",
+   "topics": [
+    "Agents & orchestration",
+    "RAG & retrieval",
+    "Evaluation & reliability"
+   ],
+   "relevance": 0.85,
+   "tldr": "A multi-agent system combining document search and structured queries achieved 70.6% top-5 retrieval accuracy on chemical process safety records, beating standard RAG (31.1%).",
+   "why": "Actionable multi-agent document search pattern improving complex enterprise retrieval accuracy over standard RAG baselines.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.50755": {
+   "id": "arxiv:2612.50755",
+   "title": "FIRMAS: An Evidence-Grounded Multi-Agent Review System for Quantamental Equity Allocation",
+   "url": "https://arxiv.org/abs/2612.50755",
+   "abstract": "Large Language Model (LLM) agents can write investment reviews at scale, but claims in their reports lack reliable links to evidence. We introduce FIRMAS, a Financial Investment Review Multi-Agent System. Its 14 LLM agents, from investment analysts to an investment committee, write quantamental stock reviews that combine quantitative models with fundamental analysis. Each claim is linked to retrieved evidence. Two evidence guardrails check analyst notes and the reports synthesized from them. They flag documents with unsupported or contradicted claims. The unsupported share rises from 2.1\\% of notes to 10.6\\% of reports, suggesting amplification during synthesis. A deterministic rule turns each committee brief into portfolio weights, so every weight remains traceable to claims and evidence. In a 52-week 2025 backtest of 15 European large-cap stocks, FIRMAS improves momentum selection, and the portfolio outperforms momentum (MOM) after transaction costs. Cumulative returns are 58.03% net and 74.19% gross, versus 34.18% and 37.25% for MOM. Risk-adjusted returns also exceed those of all other benchmarks. Estimated LLM inference costs total EUR 21.91 across all layers, about EUR 0.03 per brief. FIRMAS is publicly available.",
+   "authors": [
+    "Loris Bergeron",
+    "Jérôme François",
+    "Radu State",
+    "Jean Hilger"
+   ],
+   "org": null,
+   "published": "2026-12-31T15:54:11+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.CL",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.50755",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Agents & orchestration",
+   "topics": [
+    "Agents & orchestration",
+    "Evaluation & reliability",
+    "Efficient inference & cost"
+   ],
+   "relevance": 0.65,
+   "tldr": "FIRMAS uses 14 LLM agents with evidence guardrails to link financial claims to source notes, achieving strong backtest results for quantamental investing.",
+   "why": "Demonstrates multi-agent synthesis with strict evidence guardrails, though domain-specific to finance.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.50644": {
+   "id": "arxiv:2612.50644",
+   "title": "What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure",
+   "url": "https://arxiv.org/abs/2612.50644",
+   "abstract": "As Large Language Models (LLMs) become more capable and are increasingly used in practical applications, reliable evaluation becomes more important. Benchmarks are the main method used to compare models across commonsense reasoning, knowledge, mathematics, summarization, programming, and more recent reasoning tasks. However, the results presented by benchmarks are highly dependent on the benchmarks selected and on the way the evaluations are performed. In this review, we first study how LLM benchmarks evolved from standard NLP tasks to more challenging reasoning and real-world problems. We show that newer benchmarks have increased the difficulty of evaluation, but problems such as saturation, data contamination, and sensitivity to evaluation settings are still present. We then examine six major leader-boards and show that they use different benchmark sets, few-shot settings, answer extraction methods, and scoring metrics. Therefore, the standardization provided by leader-boards remains limited. We also discuss important properties that are not captured well by capability scores alone, including reliability, factuality, safety, fairness, multilingual performance, calibration, agentic behavior, and deployment outcomes. Based on these observations, we present a three-layer framework for LLM evaluation infrastructure. The first layer concerns the governance and maintenance of benchmarks, the second concerns evaluation protocols, and the third concerns how evaluation results influence model development, selection, and deployment. Finally, we present recommendations for future evaluation ecosystems, including multidimensional reporting, transparent evaluation settings, and evaluations that better match the intended deployment conditions.",
+   "authors": [
+    "Hadi Al Khansa",
+    "Chaymaa Abbas",
+    "Mariette Awad"
+   ],
+   "org": null,
+   "published": "2026-12-31T15:01:39+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.CL",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.50644",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Evaluation & reliability",
+   "topics": [
+    "Evaluation & reliability",
+    "Agents & orchestration",
+    "Reasoning & post-training"
+   ],
+   "relevance": 0.6,
+   "tldr": "Reviews the evolution of LLM benchmarks, showing that leaderboards remain inconsistent due to sensitivity in evaluation settings, data contamination, and prompt variations.",
+   "why": "Useful perspective when designing internal evaluation suites for production LLM systems.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.50123": {
+   "id": "arxiv:2612.50123",
+   "title": "Teaching LLMs to Know What They Don't Know Before They Try",
+   "url": "https://arxiv.org/abs/2612.50123",
+   "abstract": "Large language models (LLMs) frequently produce confident yet incorrect answers, particularly after reinforcement learning (RL) post-training. Existing confidence calibration methods either require costly repeated sampling or couple confidence estimation with answer generation, limiting their practical applicability. In this paper, we propose Reinforcement Learning with Confidence Calibration (RLCC), a training framework that teaches LLMs to produce well-calibrated confidence scores alongside their reasoning. Our key insight is that LLMs can learn to assess their likelihood of solving a problem before generating any solution---mirroring the human ability to form an intuitive judgment upon first reading a question. We introduce a group-level L1 confidence reward and prove it is a proper scoring rule, guaranteeing that truthful confidence reporting is optimal. Through a systematic study of confidence placement---before versus after the answer---we show that before-answer confidence achieves calibration quality competitive with after-answer confidence while enabling more efficient inference in routing and cascading scenarios. Extensive experiments across two model families (1.5B--32B parameters) and six reasoning benchmarks demonstrate that RLCC simultaneously improves reasoning ability and calibration, reducing Expected Calibration Error by up to 65% relative to base models (51% relative to standard RL baselines).",
+   "authors": [
+    "Chuang Zhang",
+    "Yihao Wei",
+    "Zhiming Ma",
+    "Henan Wang",
+    "Junyi Liu"
+   ],
+   "org": null,
+   "published": "2026-12-31T09:30:22+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.CL",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.50123",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Evaluation & reliability",
+   "topics": [
+    "Evaluation & reliability",
+    "Efficient inference & cost",
+    "Reasoning & post-training"
+   ],
+   "relevance": 0.78,
+   "tldr": "Introduces RLCC, a training framework that teaches LLMs to output well-calibrated confidence scores before generating answers, improving efficiency.",
+   "why": "Provides a method to obtain reliable pre-generation confidence scores, reducing unnecessary downstream LLM execution in agent loops.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.49345": {
+   "id": "arxiv:2612.49345",
+   "title": "Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation",
+   "url": "https://arxiv.org/abs/2612.49345",
+   "abstract": "Post-training for large language models (LLMs) usually relies on external supervision signals from stronger teacher models, reward models, or output verifiers. In this paper, we ask if a single model $π_θ$ can drive its own improvement by judging the quality of its own output against a set of well-defined rubrics. We introduce Self-Critic Reinforcement Learning, an online framework that trains $π_θ$ on structured rubric critiques, either in critic-only mode (zero gradient on answers) or jointly with on-policy answer generation. We observe that training the model on the critic task alone directly translates into quality improvement at serving time. On competition mathematics, grading of original versus automatically corrupted self-solutions raises Qwen3-1.7B accuracy on AIME 2024-2026 from 41.3% to 47.2% without reference answers or answer-token gradients, whereas ground-truth GRPO yields no gain. These transferred gains hold on held-out AIME 2024+2025, HMMT 2025, and Math Prize for Girls problems. On open-ended preference alignment (HelpSteer2), critic-only grading matches DPO quality in domain and out of domain on MT-Bench while outperforming it on MT-Bench Coding. It uses 15-17% fewer serving tokens than DPO on Qwen3-1.7B and writes 10.3-11.5% shorter visible answers on Gemma-4-E2B-it (DPO retains an edge on AlpacaEval 2.0 and MuSiQue). On multi-hop question answering (MuSiQue, Qwen3-4B-Thinking-2507), critic-only grading matches supervised GRPO on short contexts without gold labels. Full-context joint Self-Critic RL matches GRPO in domain with fuller visible explanations and outperforms it out of domain across MT-Bench, AlpacaEval 2.0, and HelpSteer2. Across the benchmarks, it raises pooled win rate by 1.8 pp and cuts serving tokens by 3.4-5.6% overall and 11.7-14.4% on MT-Bench.",
+   "authors": [
+    "Jun Qin",
+    "Moustafa Alzantot",
+    "Zhen Lin",
+    "Chu-Cheng Lin",
+    "Yunting Song"
+   ],
+   "org": null,
+   "published": "2026-12-30T20:54:09+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.CL",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.49345",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Reasoning & post-training",
+   "topics": [
+    "Reasoning & post-training",
+    "Evaluation & reliability",
+    "Efficient inference & cost"
+   ],
+   "relevance": 0.72,
+   "tldr": "Self-Critic RL trains models on structured rubric critiques without answer-token gradients, raising Qwen3-1.7B accuracy on math and matching DPO on preference alignment.",
+   "why": "Post-training technique for improving model reasoning and generation quality using self-critique without expensive human feedback.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.51130": {
+   "id": "arxiv:2612.51130",
+   "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+   "url": "https://arxiv.org/abs/2612.51130",
+   "abstract": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable transformer reader works beside a persistent, versioned store that keeps what it has read, records which facts replaced which, selects the few facts each question needs and supplies weight-update material. The theory is an analogy for testable predictions, with no anatomical claim. With the reader fixed, ~700 tokens from the store instead of a ~959K-token raw window lift 3-hop accuracy from 34.4% to 66.7%, mostly through fact extraction at ingest (all extracted facts: 67.8%; BM25+dense over them: 60.0%, 3 draws, n.s. vs the store). On one benchmark selection holds ~82% from 2M to 1B tokens (3 seeds at 2M-10M, n=100/scale/seed). The store's record of which value replaced which beats naive relevance retrieval by +40.4pp on real Wikipedia revision histories. In an internally pre-registered design, replay from the store (phase-1 training rows verbatim) cuts forgetting in two-phase LoRA of <=8B models by 47.0pp without hurting acquisition (+6.7pp; 97.5% lower bound +0.3pp paired, -0.2pp independent; post hoc 5pp margin). Generic replay keeps stale values (14/81 superseded probes). Current-only replay cut it to 0/81, unlike a volume-matched control (13.6%). On 11 retrieval-class tasks of RULER 128K, selection ties full-context reading with one matched reader and leads on the full response with a second (+3.9 pts, 95% CI [+1.6, +6.2]). The architecture also predicts where memory should not help or should stay off, both confirmed by the in-window tie and a lesion study in which all six brain-inspired memory features always on cost up to 47.2pp of P@1, while per-query routing gains 13-31pp.",
+   "authors": [
+    "Oliver Zahn"
+   ],
+   "org": null,
+   "published": "2026-12-31T18:45:25+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.LG",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.51130",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "RAG & retrieval",
+   "topics": [
+    "RAG & retrieval",
+    "Reasoning & post-training",
+    "Evaluation & reliability",
+    "Efficient inference & cost"
+   ],
+   "relevance": 0.88,
+   "tldr": "Sapience pairs a transformer reader with a persistent, versioned fact store, lifting 3-hop accuracy from 34.4% to 66.7% while bypassing massive raw context windows.",
+   "why": "Novel hybrid architecture combining structured fact stores with retrieval, highly relevant for advanced enterprise RAG pipelines.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.50992": {
+   "id": "arxiv:2612.50992",
+   "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2612.50992",
+   "abstract": "Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. Existing methods improve what such agents look at with active perception and reinforcement learning (RL) and what they keep with context compaction, but still face challenges in window saturation before the call budget, evidence lost to compaction, and credit assignment across folds. To address these challenges, we propose OmniPlex-RL, a native omni-modal agent trained by single-rollout RL. It introduces segments that compact the context before the context window fills, stores each observation in an omni-modal hypergraph memory with the call that re-opens its raw media, and trains each segment as its own sample under a per-modality moving batch baseline. On twelve text, multimodal and omni-modal benchmarks, five of them held out of training, OmniPlex-RL leads on all twelve with 27.0 average F1, outperforming the strongest of eight baselines by 4.5 F1 points. Our software and data are publicly available at https://github.com/LHRLAB/OmniPlex-RL.",
+   "authors": [
+    "Haoran Luo",
+    "Shangyang Wu",
+    "Ziyue Zhu",
+    "Qika Lin",
+    "Jiapu Wang",
+    "Siqiang Luo",
+    "Luu Anh Tuan"
+   ],
+   "org": null,
+   "published": "2026-12-31T17:49:27+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.LG",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.50992",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Agents & orchestration",
+   "topics": [
+    "Agents & orchestration",
+    "RAG & retrieval",
+    "Evaluation & reliability",
+    "Reasoning & post-training"
+   ],
+   "relevance": 0.75,
+   "tldr": "OmniPlex-RL uses context compaction and an omni-modal hypergraph memory to improve long-horizon omni-modal agentic workflows, outperforming baselines.",
+   "why": "Relevant architectural patterns for managing context saturation and memory in complex multi-step agent systems.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.50913": {
+   "id": "arxiv:2612.50913",
+   "title": "Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents",
+   "url": "https://arxiv.org/abs/2612.50913",
+   "abstract": "LLM agents are shifting AI from advising people to acting on their behalf through multi-step workflows. Agents with tool-use capabilities exemplify this shift, but consequential or irreversible actions warrant human approval. Approval alone does not ensure meaningful oversight: users often see agent proposals without information about downstream consequences. Assessing these proposals under epistemic uncertainty requires users to mentally simulate how they may unfold and what alternatives might achieve, potentially encouraging deference to imperfect agents. To address this gap, we introduce Forescape (https://github.com/RichardHGL/Forescape_CHI2027), a pluggable decision-support layer that provides simulation-grounded foresight for consequence-informed decision making. An empirical study (N=281) compared actions alone with four foresight presentations varying the presence of utility and rationale information. Foresight significantly improved human-agent team performance and reliance calibration, with utility information improving correct override in exploratory analyses. By operationalizing calibrated reliance within agentic workflows, our study informs the design and evaluation of effective oversight in human-agent collaboration.",
+   "authors": [
+    "Gaole He",
+    "Yifan Zhang",
+    "Tianle Ren",
+    "Ying Huang",
+    "Brian Y. Lim"
+   ],
+   "org": null,
+   "published": "2026-12-31T17:06:29+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.HC",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.50913",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Agents & orchestration",
+   "topics": [
+    "Agents & orchestration",
+    "Evaluation & reliability"
+   ],
+   "relevance": 0.7,
+   "tldr": "Introduces Forescape, a decision-support layer providing simulation-grounded foresight for human-agent teams, improving override accuracy and reliance calibration.",
+   "why": "Practical UX and decision-support pattern for high-stakes human-in-the-loop agent workflows.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.50907": {
+   "id": "arxiv:2612.50907",
+   "title": "SWE-Steer: Evaluating Agent Correction from Error-State Software Engineering Sessions",
+   "url": "https://arxiv.org/abs/2612.50907",
+   "abstract": "Coding agents rarely operate from a clean slate in practice: when a long-horizon attempt fails, it leaves behind partial edits, broken builds, and a lengthy trace built on flawed assumptions. Yet existing software engineering benchmarks evaluate agents almost exclusively from clean initial environments, leaving recovery from real deviated states unmeasured. We propose SWE-Steer, a benchmark of 164 tasks derived from 82 authentic solving failures of GPT-6.1 Sol across four long-horizon benchmarks (E2E-SWE, SWEeper-Bench, SWE-Refactor-Bench, and DeepSWE). Each failure pairs unguided correction (autonomous fault diagnosis from the deviated workspace and prior session) against feedback-guided correction (adding concise observed behavioral discrepancies) on the exact same post-failure state. Across 13 frontier models and six agent harnesses totaling 13,940 rollouts (with 1.49M tool calls profiled under Claude Code), unguided correction proves sharply difficult (4.9%--38.8% under Claude Code), with same-family GPT-6.1 Sol recovering only 9.5% of its own failures. Gemini 4 Neon leads overall Pass@1 (52.3%) and Pass@4 (55.5%), while DeepSeek V4.1-Flash surges from 38.0% Pass@1 to 51.8% Pass@4. Observed feedback lifts every model by +27.4 to +43.8 percentage points (to 44.5%--66.2%) with regression as low as 1.8%, while cutting median token consumption by up to 57%. Cross-harness sweeps preserve top-tier model rankings while exposing order-of-magnitude differences in compute and inference cost across scaffolds.",
+   "authors": [
+    "Fang Niu",
+    "Leqi Zheng",
+    "Siyu Lin",
+    "Yichen Gong",
+    "Gan Luo",
+    "Xiaomeng Hu",
+    "Max Zhang",
+    "Yue Chen",
+    "Tong Zhang",
+    "Jiwei Tang",
+    "Songyuanyi Lu",
+    "Zeyu Zheng"
+   ],
+   "org": null,
+   "published": "2026-12-31T17:04:37+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.SE",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.50907",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Agents & orchestration",
+   "topics": [
+    "Agents & orchestration",
+    "Evaluation & reliability",
+    "Efficient inference & cost"
+   ],
+   "relevance": 0.8,
+   "tldr": "Introduces SWE-Steer, a 164-task benchmark evaluating how coding agents recover from broken builds and error states, revealing severe unguided recovery limits (9.5%).",
+   "why": "Provides concrete evaluation data and error-state recovery strategies for robust long-running agent harnesses.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.50332": {
+   "id": "arxiv:2612.50332",
+   "title": "Ontology World Models",
+   "url": "https://arxiv.org/abs/2612.50332",
+   "abstract": "Large language model (LLM) agents are increasingly capable of reasoning, tool use, and multi-step task execution, yet their reliability in external environments remains limited by the lack of an explicit, unified representation of the world in which they operate. Existing approaches expose environmental information through prompts, tool descriptions, retrieval, protocols, and experience, leaving the global structure, operational constraints, and boundaries of the agent-accessible world largely implicit. We introduce Ontology World Models (OWMs), a framework that repositions ontology from a semantic layer for data and knowledge to an explicit model of the agent-accessible world. An OWM organizes world knowledge into three complementary layers: World Vocabulary, World Grammar, and World Semantics, describing existing entities and resources, permitted actions and transitions, and the constraints and meanings governing their use. In particular, OWM makes the boundary of the agent-accessible world explicit, providing a structured basis for determining both what an agent can do and what falls outside its operational scope. Building on this representation, we develop an OWM-native Agent architecture in which the OWM specifies the operating environment and a dedicated Harness grounds this specification in concrete resources, maintains runtime state, and constrains execution. We further present a framework for automated OWM construction, validation, grounding, continual evolution, and recursive self-improvement. Finally, we extend OWM with a predictive world model for outcome prediction, impact prediction, and trajectory simulation and evaluation, instantiated in economic environments via Economic World Models (EWMs) to generate counterfactual rollouts for decision making before real-world execution.",
+   "authors": [
+    "Jingyuan Wang",
+    "Dayan Pan",
+    "Lin William Cong",
+    "Xiaojian Wang"
+   ],
+   "org": null,
+   "published": "2026-12-31T12:04:20+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.AI",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.50332",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Agents & orchestration",
+   "topics": [
+    "Agents & orchestration",
+    "RAG & retrieval",
+    "Evaluation & reliability",
+    "Reasoning & post-training"
+   ],
+   "relevance": 0.75,
+   "tldr": "Introduces Ontology World Models (OWMs), organizing agent environments into a three-layer framework of vocabulary, grammar, and semantics to explicitly define action boundaries and constraints.",
+   "why": "Provides a structured method for designing multi-agent tool use and environment constraints to improve task reliability.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.50241": {
+   "id": "arxiv:2612.50241",
+   "title": "XTwin: A Zero-Middleware Governance and Reliability Microkernel for Always-On LLM Agents",
+   "url": "https://arxiv.org/abs/2612.50241",
+   "abstract": "LLM agent frameworks excel in episodic, sandboxed benchmarks, yet struggle as 24/7 always-on digital twins and enterprise R&D assistants across live group chats, Git forges, and shared documentation. In continuous operation, non-deterministic LLM execution collides with non-transactional external surfaces, causing three systemic failures: (1) control-plane starvation and token amplification under message storms, (2) duplicate irreversible side effects and TOCTOU target drift across timeouts, crashes, and human approvals, and (3) ungoverned memory poisoning and code-reference staleness in opaque vector stores. We present XTwin, a zero-middleware governance and reliability microkernel compiled as a single static pure-Go binary (CGO_ENABLED=0) backed by embedded SQLite. Layer 1 unifies a deterministic zero-token Stage-1 admission gate, a 3-lane priority ingress dispatcher, a channel-agnostic SHA-256 target-fingerprint approval state machine, and a 3-phase Outbox side-effect ledger prohibiting blind retries on uncertain (unknown) outcomes. Layer 2 builds a local-first, Markdown-as-source-of-truth knowledge flywheel atop Layer 1's approval and Outbox primitives, combining a pure-Go bilingual (CJK + ASCII identifier) 3-way Fail-Open Reciprocal Rank Fusion (RRF) retriever with retrieval-time source-code drift demotion. Across 1,200 fault-injection trials, storm benchmarks, a 1,000-10,000 note bilingual corpus, and 30+30 skill-security and injection-defense trials, XTwin eliminates duplicate external side effects (0.0%) and approval TOCTOU drift (100% blocked), cuts P99 storm control latency by 622x-1,154x (1.93 ms), lifts bilingual Recall@3 from 3.3% (vanilla FTS5) and 62.2% (vector-only) to 80.0% with 100% Fail-Open outage survival, reduces static skill-scanner false positives from 100.0% to 0.0% at 100.0% malicious recall, and boots in 13.3 ms within 29.6 MB of idle RAM.",
+   "authors": [
+    "Zenghui Guan"
+   ],
+   "org": null,
+   "published": "2026-12-31T11:00:18+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.SE",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.50241",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Agents & orchestration",
+   "topics": [
+    "Agents & orchestration",
+    "Evaluation & reliability",
+    "RAG & retrieval",
+    "Efficient inference & cost"
+   ],
+   "relevance": 0.85,
+   "tldr": "Presents XTwin, a Go microkernel addressing 24/7 LLM agent failures via admission gates, priority ingress, target-fingerprint approvals, and a 3-phase outbox side-effect ledger.",
+   "why": "Directly applicable architectural patterns for building robust, always-on production agent systems with reliable side-effect handling.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.50184": {
+   "id": "arxiv:2612.50184",
+   "title": "WebDevHorizon: Evaluating Coding Agents on Complete Web Feature Delivery",
+   "url": "https://arxiv.org/abs/2612.50184",
+   "abstract": "Driven by rapid advances in large language models, autonomous coding agents are increasingly applied to full-stack Web development. Existing benchmarks, however, typically evaluate either the resolution of isolated repository-level issues or the greenfield development of Web applications from scratch. In practice, developers regularly implement user-facing features within established Web codebases. Delivering such features is inherently a long-horizon, cross-layer endeavor: an agent must understand and modify frontend interfaces, backend logic, and often database schemas, while keeping states synchronized across these layers through iterative test and runtime feedback. Yet, it remains uncertain how reliably autonomous agents can complete such full-stack feature implementation tasks. In this paper, we introduce WebDevHorizon, a benchmark for long-horizon, full-stack Web feature delivery. It comprises 114 tasks obtained from 52 releases across 24 public repositories. Each task corresponds to a product feature shipped by the repository maintainers, with its behavioral requirements reconstructed from the project's development history. To evaluate feature-level behavioral completeness, WebDevHorizon maps these requirements to executable checks of component behavior, API contracts, persistent state, and browser workflows as needed. The environments and test suites are human-verified, and a task is resolved only when all target and regression checks pass. Evaluating nine frontier LLMs with mini-swe-agent highlights the difficulty of long-horizon delivery: across trajectories averaging 61-195 agent steps per task, models resolve 13.16%-54.39% of tasks, led jointly by Opus 5.5 and GPT-6.1-Sol.",
+   "authors": [
+    "Lishui Fan",
+    "Zhiyuan Zhai",
+    "Jingyao Li",
+    "Michelle Shu",
+    "Bingjin Chen",
+    "Zheng-Fan Wu",
+    "Zhongxin Liu"
+   ],
+   "org": null,
+   "published": "2026-12-31T10:18:30+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.SE",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.50184",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Agents & orchestration",
+   "topics": [
+    "Agents & orchestration",
+    "Evaluation & reliability"
+   ],
+   "relevance": 0.5,
+   "tldr": "Proposes WebDevHorizon, a benchmark of 114 tasks across 24 public repositories for evaluating full-stack Web feature delivery in autonomous coding agents.",
+   "why": "Useful evaluation methodology if building software engineering agents, though narrow to full-stack codebases.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.49873": {
+   "id": "arxiv:2612.49873",
+   "title": "RegBench: Source-Grounded Benchmarks for Regulatory Cross-Reference Reasoning",
+   "url": "https://arxiv.org/abs/2612.49873",
+   "abstract": "Compliance work in regulated domains requires tracking cross-references across sections and applying the resulting chain to numeric or categorical decisions. Existing benchmarks test long-document retrieval, multi-hop QA and citation-linked retrieval over short statute units, but none grades the complete source-grounded derivation that carries a scenario along a cross-reference chain through long regulatory documents to a verdict. We introduce RegBench, a specialised benchmark comprising 827 expert-level questions grounded in 4,766 atomic-fact propositions from DNV Ship Rules and the U.S. Basel III capital regulation, 12 CFR Part 217. Frontier systems reach only 17-49% strict accuracy on DNV and 17-57% on Basel, with clear tier degradation as required context scope increases, and an independent judge from a third vendor preserves 40 of 42 pairwise orderings. With the reader held fixed, two published graph-RAG retrievers do not close the evidence-discovery gap: HippoRAG performs on par with BM25, and GraphRAG's local-search context falls 16-18 percentage points below it on both corpora. To scale such evaluations, we present a novel framework that converts regulatory cross-reference graphs into source-grounded QA items with minimal human effort. This is achieved through a graph-anchored generation pipeline that samples reference chains to synthesise scenarios, and a calibrated audit (v5d) that bounds quality without expert review of every question. Our automated audit agrees with SME annotation on 99.0% of items and 99.1% of atomic facts in a fully audited 200-item DNV pool, and transfers to 12 CFR Part 217 without tuning. Together with independently validated answer grading, these results support strict atomic-fact evaluation at benchmark scale.",
+   "authors": [
+    "Dayi Song",
+    "Yiqiao Tang",
+    "Zean Chen",
+    "Yifu Hou",
+    "Yixuan Dou",
+    "Xue Yu",
+    "Zitian Gong",
+    "Pengyu Chen",
+    "Jiawen Zou",
+    "Jianzhi Lu",
+    "Deming Ding",
+    "Xiang Zha",
+    "Xudong Xu",
+    "Chenxi Ma",
+    "Weimin Tan",
+    "Bo Yan"
+   ],
+   "org": null,
+   "published": "2026-12-31T06:15:09+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.AI",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.49873",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "RAG & retrieval",
+   "topics": [
+    "RAG & retrieval",
+    "Evaluation & reliability",
+    "Reasoning & post-training"
+   ],
+   "relevance": 0.8,
+   "tldr": "Introduces RegBench, an 827-question benchmark for source-grounded regulatory cross-reference reasoning, showing existing graph-RAG retrievers struggle with deep chains.",
+   "why": "Highlights failure modes of standard graph-RAG in complex multi-hop regulatory retrieval, informing evaluation and retrieval architecture.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.49854": {
+   "id": "arxiv:2612.49854",
+   "title": "SingGuard-RSI: A Unified Policy-Adaptive Decision Guardrail with Co-Evolving Harness",
+   "url": "https://arxiv.org/abs/2612.49854",
+   "abstract": "As autonomous agents operate in increasingly complex environments where different safety policies govern their interactions with users and tools, guardrails must use the full interaction history available at each step to identify prohibited actions accurately and in real time. We introduce SingGuard-RSI, a unified guardrail for content and agent safety. It combines SingGuard-RSI-Base, a 4B policy-adaptive decision model, with a co-evolving harness. For each agent trajectory, the harness selects the applicable formatted safety policies, and the model checks the trajectory against these policies in parallel and returns an instant verdict for each. In the recursive self-improvement loop, fast evolution keeps the base model frozen and optimizes the policy pool through iterative search. Slow evolution then freezes the harness and fine-tunes the base model to correct errors identified during policy search. With general safety policies, SingGuard-RSI-Base achieves macro Unsafe F1 scores of 79.58% across seven agent safety benchmarks and 86.60% across five content safety benchmarks. At inference time, the model checks each policy with a P50 latency of 181.96 ms, corresponding to a 1.5x to 39.0x speedup over competing guardrails. For dynamic policy adherence, SingGuard-RSI-Base achieves a state-of-the-art composite score of 97.18% on our newly developed DPA-Bench. After five rounds of co-evolution between the harness and the base model, SingGuard-RSI-Evolved raises macro Unsafe F1 from 79.58% to 81.08% on agent safety and from 86.60% to 89.62% on content safety, surpassing all evaluated baselines in both domains.",
+   "authors": [
+    "Sibo Yi",
+    "Yuxiao Xiang",
+    "Huili Wang",
+    "Jianan Ma",
+    "Ruixiao Lin",
+    "Zhehao Zhou",
+    "Xinhao Deng",
+    "Jun Lan",
+    "Shiwen Cui",
+    "Changhua Meng",
+    "Weiqiang Wang"
+   ],
+   "org": null,
+   "published": "2026-12-31T05:57:40+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.AI",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.49854",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Evaluation & reliability",
+   "topics": [
+    "Agents & orchestration",
+    "Evaluation & reliability",
+    "Efficient inference & cost"
+   ],
+   "relevance": 0.75,
+   "tldr": "Proposes SingGuard-RSI, combining a 4B policy-adaptive decision model with a co-evolving harness to check agent trajectories against safety policies in parallel.",
+   "why": "Practical guardrail pattern for real-time safety and policy adherence checks in production multi-agent systems.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2609.37656": {
+   "id": "arxiv:2609.37656",
+   "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+   "url": "https://arxiv.org/abs/2609.37656",
+   "abstract": "Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence supporting the generated responses remains difficult to identify. Faithful token attribution explains an LVLM's response by assigning scores that rank image and prompt tokens by how much the model relies on them, such that removing higher-ranked tokens causes the likelihood of the generated response to drop more rapidly. However, existing token-attribution methods have been developed mainly for text-based language models, and our empirical study reveals two challenges when complex multimodal sources are involved. First, the joint image-text attribution can underrepresent visual evidence relative to text, obscuring the image regions supporting the response. Second, visual evidence may influence the generated response through multiple intermediate reasoning paths, while existing methods trace only a limited subset of these paths, causing important visual contributions to be underestimated. Motivated by these insights, we introduce VTrace, a multimodal token-attribution framework that traces input contributions through intermediate reasoning and calibrates attribution scores across modalities. VTrace constructs pairwise attributions that highlight token-specific contributions and aggregates all forward attribution paths in closed form to account for both direct and indirect contributions. Cross-modal calibration then rescales image and text attribution scores using modality contributions estimated from response-likelihood changes, enabling a unified ranking of input tokens. Evaluations against seven baselines across six visual reasoning benchmarks demonstrate the superior attribution faithfulness. Project page: https://vtrace-attribution.github.io/.",
+   "authors": [
+    "Bowen Yuan",
+    "Danny Wang",
+    "Ruihong Qiu",
+    "Zijian Wang",
+    "Zi Huang"
+   ],
+   "org": "The University of Queensland",
+   "published": "2026-12-30T00:00:00+00:00",
+   "source": "HF Daily Papers",
+   "sources": [
+    "HF Daily Papers"
+   ],
+   "category": null,
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2609.37656",
+   "hf_url": "https://huggingface.co/papers/2609.37656",
+   "code": null,
+   "project": "https://vtrace-attribution.github.io/",
+   "upvotes": 2,
+   "summary_hint": "VTrace is a multimodal token-attribution framework that traces all forward reasoning paths and calibrates image-text attribution scores to more faithfully rank input tokens in large vision-language models.",
+   "topic": "Evaluation & reliability",
+   "topics": [
+    "Evaluation & reliability",
+    "Reasoning & post-training"
+   ],
+   "relevance": 0.3,
+   "tldr": "Introduces VTrace, a multimodal token-attribution framework to rank image and prompt tokens by how much a vision-language model relies on them.",
+   "why": "Too focused on vision-language model interpretability rather than standard LLM applications or enterprise search.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.47860": {
+   "id": "arxiv:2612.47860",
+   "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+   "url": "https://arxiv.org/abs/2612.47860",
+   "abstract": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly. However, directly extending fixed-size block decoding to multi-domain scenarios is challenging because different domains naturally favour different block size strategies and no single size performs best across all domains. Recent adaptive block-size methods attempt to address this by adding heuristic rules that extend block boundaries to certain predefined tokens or newline characters. However, these methods rely on external rules and prompt-specific cues, thereby not enabling dLLMs to explicitly learn adaptive block-size selection ability for cross-domain generalisation. To address this, we propose HiBlock, a Hierarchical Block-size policy learning framework via Group Relative Policy Optimization (GRPO). HiBlock comprises a high-level policy that selects a block-size action and a low-level policy that generates the response under the selected block size, transforming block size from a predefined hyperparameter into a learnable action. During post-training, HiBlock explores diverse block-size actions across GRPO rollouts, while during inference, the learnt policy selects a block size for each input task before response generation. Experiments on 13 benchmarks show its effectiveness in dLLM cross-domain generalisation.",
+   "authors": [
+    "Yan Jiang",
+    "Yanran Tang",
+    "Ruihong Qiu",
+    "Zi Huang"
+   ],
+   "org": "University of Queensland ",
+   "published": "2026-12-30T00:00:00+00:00",
+   "source": "HF Daily Papers",
+   "sources": [
+    "HF Daily Papers"
+   ],
+   "category": null,
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.47860",
+   "hf_url": "https://huggingface.co/papers/2612.47860",
+   "code": null,
+   "project": null,
+   "upvotes": 3,
+   "summary_hint": "HiBlock learns to select block sizes through hierarchical policy optimization with Group Relative Policy Optimization, improving diffusion large language models’ cross-domain generalization.",
+   "topic": "Efficient inference & cost",
+   "topics": [
+    "Evaluation & reliability",
+    "Efficient inference & cost",
+    "Reasoning & post-training"
+   ],
+   "relevance": 0.4,
+   "tldr": "Proposes HiBlock, a hierarchical block-size policy learning framework via GRPO for cross-domain generalization in diffusion large language models.",
+   "why": "Narrow focus on diffusion LLMs rather than autoregressive transformer inference pipelines used in standard LLM apps.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.48539": {
+   "id": "arxiv:2612.48539",
+   "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+   "url": "https://arxiv.org/abs/2612.48539",
+   "abstract": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy. Coding every object from scratch makes the task harder, because rigid free-form objects are difficult to express in code and take many render-and-compare edits to approximate. We argue that such objects should be generated by a dedicated 3D model, so that the VLM can focus on the room structure, objects with moving parts, materials and lighting. Based on this insight, we introduce ReconViaGen-Agent, a framework that improves the scene reconstruction capability of open-weight VLMs without changing their weights. To learn accurate object placement in real scenes, we construct ReconSceneNet, which pairs real RGB-D observations with complete meshes and geometrically verified poses for 61,062 object instances from over 1,000 indoor scenes. We use it to fine-tune the pose branch of ReconViaGen-Occ, an object model that generates posed meshes from RGB-D views and achieves state-of-the-art surface accuracy on SCANnotate++ and ADT Static. Geometric alignment then refines the mesh poses against the input views, and a coding agent builds the rest of the scene around the aligned meshes with per-object error feedback. On ScanNet++ rooms, ReconViaGen-Agent improves the rendering quality and depth accuracy of both DeepSeek-V4.1-Flash and Mistral 5 Flash.",
+   "authors": [
+    "Yingbo Xiao",
+    "Zhenyu Li",
+    "Bin Hu",
+    "Liujia Ma",
+    "Zhengwentai Sun",
+    "Mutian Xu",
+    "Yuantao Chen",
+    "Jiahao Chang",
+    "Xiaoguang Han"
+   ],
+   "org": null,
+   "published": "2026-12-30T00:00:00+00:00",
+   "source": "HF Daily Papers",
+   "sources": [
+    "HF Daily Papers"
+   ],
+   "category": null,
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.48539",
+   "hf_url": "https://huggingface.co/papers/2612.48539",
+   "code": null,
+   "project": "https://akirikka.github.io/ReconViaGen-Agent/",
+   "upvotes": 1,
+   "summary_hint": "A framework improves open-weight vision-language models' indoor scene reconstruction by using a dedicated 3D object model for posed meshes and a coding agent for the remaining scene elements, yielding better rendering and depth accuracy.",
+   "topic": "Agents & orchestration",
+   "topics": [
+    "Agents & orchestration",
+    "Reasoning & post-training"
+   ],
+   "relevance": 0.2,
+   "tldr": "Introduces ReconViaGen-Agent to improve open-weight VLM indoor scene reconstruction using a dedicated 3D object model and fine-tuned pose branch.",
+   "why": "Entirely focused on 3D computer vision and robotics-adjacent scene reconstruction, irrelevant to text/RAG/agents.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.50504": {
+   "id": "arxiv:2612.50504",
+   "title": "What Aggregate Accuracy Hides in Multimodal Agent Memory",
+   "url": "https://arxiv.org/abs/2612.50504",
+   "abstract": "A single end-to-end accuracy mean has become the de facto gold standard for multimodal agent memory. Yet one summary score conflates mismatched setups, cancels opposing answer changes under aligned conditions, and hides errors across storage, retrieval, and reasoning. Direct inspection of stored textual claims neither generalizes across graphs, layered summaries, and visual pointers nor captures how retrieved images and text interact under bounded budgets. We introduce MM-MemAudit, an intervention-based framework that locates failures by testing how answers change under matched cutoffs and budgets, controlled image loads, and direct ground-truth history. Evaluating 11 systems and three open vision-language models across four benchmarks uncovers bottlenecks at every stage. In storage, once aligned cutoffs and captioners remove ranking reversals, five 8B summarization agents spend 3-4x as many write tokens across benchmarks yet fail to beat source-preserving LiteReopen across 20 comparisons, while raw pointers remain competitive under an 8K online cap. During retrieval on 8B WorldMemArena, raw frames raise mean accuracy by only 0.6 percentage points yet flip 20.8% of answers, with 76.5% canceling within subtasks. Controlled load tests show frames recover visual details but disrupt queries solvable from text alone. We therefore retrieve images only when text-only answers abstain, invoking images on 21.2% of queries while outperforming text-only and always-image retrieval by 2.8 and 1.7 percentage points on 2,987 held-out WorldMemArena queries. Finally, even when we supply completed state-transition histories directly on 8B WorldMemArena, 69%-83% of each system's errors persist. MM-MemAudit moves evaluation beyond single-score rankings toward answer-change and ground-truth history checks, guiding systems to preserve raw records, retrieve images selectively, and strengthen state reasoning.",
+   "authors": [
+    "Congwen Liang",
+    "Quan Zhou",
+    "Yaoyu Jiang",
+    "Zijun Long"
+   ],
+   "org": null,
+   "published": "2026-12-31T13:48:58+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.CL",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.50504",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Evaluation & reliability",
+   "topics": [
+    "Agents & orchestration",
+    "Evaluation & reliability",
+    "Reasoning & post-training"
+   ],
+   "relevance": 0.7,
+   "tldr": "Presents MM-MemAudit, an intervention-based framework evaluating multimodal agent memory across storage, retrieval, and reasoning stages.",
+   "why": "Provides diagnostic techniques for uncovering memory and retrieval bottlenecks in agent pipelines.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.50090": {
+   "id": "arxiv:2612.50090",
+   "title": "Prefill-Only Inference-Cost Attacks and Defenses in Reasoning RAG via Conflict-Induced Hesitation",
+   "url": "https://arxiv.org/abs/2612.50090",
+   "abstract": "Retrieval-Augmented Generation (RAG) enables reasoning language models to answer knowledge-intensive queries, but it also introduces an inference-cost attack surface in which a single injected passage induces excessively long chains of thought. Existing stealthy cost attacks optimize passages by decoding full responses during reward evaluation, coupling training time directly to output length. We investigate whether signals of extended reasoning can instead be read from prefill activations before decoding begins. From length-matched factual-contradiction and deliberative-style contrasts on an open-weight proxy model, we extract two nearly orthogonal Conflict-Induced Hesitation (CIH) directions. Positive steering along these directions expands response length on held-out reasoning queries, and their prefill projections correlate with clean-relative output-length shifts across five unseen frontier target models without length supervision. Our attack method, Hesitation-Aware RAG Poisoning (HARP), uses this prefill signal as a surrogate reward, accelerating reward scoring by 106.6x and full reinforcement learning by 5.69x while matching a decoded-reward baseline in cost amplification and answer accuracy. Our defense, CIH-Shield, applies the same frozen directions with benign-calibrated thresholds to screen retrieved contexts in 95 ms and isolate flagged passages. It reduces excess output cost by 23%-46% under overt cost and answer-poisoning attacks, and by 5.6%-10.4% under covert RL attacks.",
+   "authors": [
+    "Chengliang Liu",
+    "Liang-Bo Ning",
+    "Wenqi Fan",
+    "Qing Li"
+   ],
+   "org": null,
+   "published": "2026-12-31T09:02:33+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.CL",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.50090",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "RAG & retrieval",
+   "topics": [
+    "RAG & retrieval",
+    "Reasoning & post-training",
+    "Efficient inference & cost"
+   ],
+   "relevance": 0.8,
+   "tldr": "Demonstrates a prefill-cost attack (HARP) using conflict-induced hesitation to trigger excessive reasoning tokens in RAG, achieving a 106.6x acceleration in reward scoring.",
+   "why": "Crucial security and cost-control insight regarding prompt injection and retrieval-induced token inflation in reasoning LLMs.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.49492": {
+   "id": "arxiv:2612.49492",
+   "title": "GainRank: Marginal-Gain Reranking for Deep-Research Agents",
+   "url": "https://arxiv.org/abs/2612.49492",
+   "abstract": "Deep-research agents need evidence that adds useful information as their searches progress. A relevant document may contribute little beyond previously visited documents, occupying a result slot that could otherwise present missing evidence. We study marginal-gain reranking, which favours candidates that are relevant to the main question but not yet covered by previously visited documents. A proof of concept with online LLM judges shows that reranking by marginal gain reduces agent steps compared with relevance reranking. We introduce GainRank, a compact cross-encoder that scores candidates by their marginal gain given the agent's visit history. It is trained on gain labels derived offline from Qwen3.5-27B judgements of relevance and coverage, without access to gold answers. Across four first-stage retrievers with Tongyi, GainRank improves answer accuracy over no reranking by an average of 7.0 percentage points on InfoSeek-Eval and 8.0 points on BrowseComp-Plus, while reducing agent steps on both benchmarks. On BrowseComp-Plus, the gains extend across eight first-stage retrievers and six agent backbones. Ablations show that both the visit history and marginal-gain supervision contribute to these gains, and analyses show that GainRank ranks unvisited gold documents ahead of visited ones and surfaces them earlier, which helps most under small turn budgets. Code and model will be released.H.3.3",
+   "authors": [
+    "Haodong Chen",
+    "Shuai Wang",
+    "Shengyao Zhuang",
+    "Guido Zuccon",
+    "Teerapong Leelanupab"
+   ],
+   "org": null,
+   "published": "2026-12-30T23:42:36+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.IR",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.49492",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "RAG & retrieval",
+   "topics": [
+    "RAG & retrieval",
+    "Agents & orchestration",
+    "Evaluation & reliability"
+   ],
+   "relevance": 0.85,
+   "tldr": "Introduced GainRank, a compact cross-encoder that reranks retrieved documents by marginal gain relative to an agent's search history. Trained on Qwen3.5-27B labels, it improved answer accuracy by 7-8 percentage points while reducing agent search steps.",
+   "why": "Directly applicable to multi-step RAG and deep research agents to reduce redundant context and improve retrieval efficiency.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.49484": {
+   "id": "arxiv:2612.49484",
+   "title": "An Empirical Study of Hybrid Retrieval Gains under Conformal Filtering",
+   "url": "https://arxiv.org/abs/2612.49484",
+   "abstract": "Hybrid retrieval can elicit more answers from a language model than dense retrieval alone. How many of those gains reach users when a conformal filter can withhold an answer? We study this question in retrieval-augmented generation by separating initial abstentions from answers suppressed after generation. Across question answering benchmarks, hybrid retrieval generally retains an advantage in answer rate over dense retrieval, although the gap narrows at the strictest factuality target. On NewsQA, the filter removes enough hybrid answers to reverse the ranking at the greater retrieval depth. This reversal is sensitive to the calibration split. An exploratory replication with Claude preserves the aggregate advantage but does not reproduce the reversal. BM25 remains competitive with both approaches. Tracking answers through generation and filtering reveals where a retrieval advantage diminishes, disappears or changes direction.",
+   "authors": [
+    "Muhammad Aimal Rehman Chi-Kuang Yeh"
+   ],
+   "org": null,
+   "published": "2026-12-30T23:25:59+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.IR",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.49484",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "RAG & retrieval",
+   "topics": [
+    "Evaluation & reliability",
+    "RAG & retrieval"
+   ],
+   "relevance": 0.65,
+   "tldr": "Evaluated hybrid retrieval gains under conformal filtering across QA benchmarks, showing that initial retrieval advantages can diminish or reverse depending on abstention thresholds and dataset characteristics.",
+   "why": "Useful background when evaluating whether hybrid search investments actually survive grounded RAG pipelines with strict abstention filters.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.49260": {
+   "id": "arxiv:2612.49260",
+   "title": "Verifiable State-Machine Plans for Small Language Model Agents",
+   "url": "https://arxiv.org/abs/2612.49260",
+   "abstract": "Language-model agents usually perform tool calls sequentially. Each call appends to the context, and each decision is a new chance to err, with no way to inspect the agent's reasoning before it acts. We study an alternative in which the model writes its tool calls as a state machine. The plan language has a finite set of states, with one tool call per state and no mutable variables. A deterministic validator checks each plan before any tool runs, and deterministic code executes it. We ask whether this plan layer makes small open-weight models viable tool operators, and whether their remaining shortfalls, malformed plans and tasks too hard for them to plan, can be repaired. On a simulated industrial fermentation, the answer is yes for Qwen2.5-14B on everyday operating and monitoring tasks, and no for Qwen2.5-7B. For three Claude models, state-machine plans cut model calls by 39--45\\% with no loss in task completion. Served on a single GPU, with four repair rules applied in code, the 14B model completed every run of five everyday operating tasks. On six monitoring tasks, it significantly outperformed its own stepwise operation, completing 28 of 30 runs with state-machine plans and 16 of 30 with stepwise tool calls ($p = 0.0009$). Stepwise, the 14B model failed mostly by misjudging a comparison, which a state-machine plan leaves to deterministic code. The 7B model completed fewer tasks with plans than without, mostly because its plans were valid but wrong. On five scenarios built to test the limits of the plan language, the 14B model solved none on its own. Executing plans written once by Claude Opus 4.8, it solved 11 of 15 runs (9 with our first prompt), at less than a sixth of the runtime cost of Opus per solved run. Finally, we outline a workflow for regulated manufacturing in which a model drafts the procedure, code tests it, and people sign it.",
+   "authors": [
+    "Ahmed Elsheikh",
+    "Zachary Land",
+    "Ahmed Samir",
+    "Rem Collier",
+    "Omar Bayomie"
+   ],
+   "org": null,
+   "published": "2026-12-30T19:40:54+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.MA",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.49260",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Agents & orchestration",
+   "topics": [
+    "Agents & orchestration",
+    "Efficient inference & cost",
+    "Reasoning & post-training"
+   ],
+   "relevance": 0.8,
+   "tldr": "Proposed encoding agent tool calls as deterministic state machines validated by code before execution. Using Qwen2.5-14B and Claude models, this approach cut model calls by 39-45% without losing task completion.",
+   "why": "Actionable pattern for building reliable, structured agent workflows with smaller open-weight models while cutting LLM token costs.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.45869": {
+   "id": "arxiv:2612.45869",
+   "title": "TeamworkBench: A Paradigm-Agnostic Benchmark for Multi-Agent Collaboration in Minecraft",
+   "url": "https://arxiv.org/abs/2612.45869",
+   "abstract": "Multi-agent systems employ diverse collaboration paradigms to divide work, exchange information, and coordinate decisions. Understanding when each paradigm performs well is essential for designing effective multi-agent systems. However, existing benchmarks can introduce paradigm bias by prescribing roles and workflows or covering only a narrow range of coordination demands. We introduce TeamworkBench, a paradigm-neutral benchmark and extensible framework comprising 50 Minecraft construction tasks across five building families and ten difficulty levels. TeamworkBench allows teams to freely organize their collaboration under common evaluation conditions and assesses construction quality separately from resource efficiency. We evaluate ten paradigms across three language models and six tasks. Depending on the model, 36 to 44 of the 45 paradigm pairs reverse their relative rankings across tasks. On one task, teams using the same model achieve identical quality scores at nearly threefold differences in inference cost. These findings highlight the importance of diverse task demands and independent resource evaluation in comparing collaboration paradigms.",
+   "authors": [
+    "Ziyan Jiang",
+    "Zhixiu Zhang",
+    "Ruiling Yu",
+    "Yunjun Gao",
+    "Yuren Mao"
+   ],
+   "org": null,
+   "published": "2026-12-29T03:43:30+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.AI",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.45869",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Agents & orchestration",
+   "topics": [
+    "Agents & orchestration",
+    "Evaluation & reliability",
+    "Efficient inference & cost"
+   ],
+   "relevance": 0.4,
+   "tldr": "Built TeamworkBench to evaluate ten multi-agent collaboration paradigms across 50 Minecraft construction tasks, revealing massive performance swings across models and paradigms.",
+   "why": "Too domain-specific (Minecraft) to directly apply to enterprise agent architectures, despite general insights on collaboration paradigms.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.50677": {
+   "id": "arxiv:2612.50677",
+   "title": "Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks",
+   "url": "https://arxiv.org/abs/2612.50677",
+   "abstract": "Large language model (LLM)-based agentic workflows for autonomous scientific discovery hold enormous potential for accelerating science, but produce solutions that are difficult for scientists to verify or reason over. Multiobjective Pareto learning offers a potential solution: an agent that iteratively explores the Pareto frontier of a problem can reveal trends, trade-offs, and knowledge gaps in the solution space. However, it is unclear what kind of feedback an LLM agent needs to explore the Pareto frontier effectively. In this paper we explore the effect of different forms of feedback on the performance of a generator-evaluator workflow: a scalarized score, multiobjective score vectors, LLM-written textual feedback, or vectors combined with text. We test these on two structurally different problems under a budget of 1,000 oracle calls: BCC/B2 superalloy design with 8 objectives, and multi-objective molecular design built on the PMO benchmark with 4-6 objectives. In every setting, multiobjective feedback outperforms scalarized feedback; multivariate score vectors are the most consistent choice, but which type is best depends on the LLM backbone and the task. LLM agents also achieve higher hypervolume than the evolutionary baselines NSGA-II, NSGA-III, and KGB-DMOEA in every alloy experiment and in 23 of 24 molecular design experiments.",
+   "authors": [
+    "Satanu Ghosh",
+    "Collin Holgate",
+    "Neal R. Brodnik",
+    "Doug Downey",
+    "Samantha Daly",
+    "Tresa M. Pollock",
+    "Samuel Carton"
+   ],
+   "org": null,
+   "published": "2026-12-31T15:16:52+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.LG",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.50677",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Agents & orchestration",
+   "topics": [
+    "Agents & orchestration",
+    "Evaluation & reliability"
+   ],
+   "relevance": 0.5,
+   "tldr": "Compared feedback types for multi-objective Pareto learning in agentic generator-evaluator workflows, showing multivariate score vectors outperform scalarized scores.",
+   "why": "Interesting optimization perspective, but focused heavily on scientific discovery (materials design) rather than enterprise agent apps.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.50393": {
+   "id": "arxiv:2612.50393",
+   "title": "Share the Cache, Rewrite the State: Early-Exit Prefill for Hybrid Linear-Attention LLMs",
+   "url": "https://arxiv.org/abs/2612.50393",
+   "abstract": "Hybrid linear-attention models replace most full-attention layers with linear attention to cut decoding KV-cache memory, yet long-context prefill still propagates every prompt token through all layers. Cross-layer cache sharing enables early-exit prefill at an intermediate layer, but existing designs target only full-attention or sparse-attention models. On hybrid linear-attention backbones, directly sharing their recurrent states degrades quality. Full attention has a bilinear readout whose query and output projections can absorb cross-layer KV differences, whereas a linear-attention state is a lossy compression whose discarded information cannot be recovered at readout. We therefore introduce HyBridge, where full-attention layers share the KV cache and linear-attention layers independently rewrite their states. This allows prefill to exit early at the split point while cutting the KV cache in half. We implement this early-exit prefill engine in SGLang, achieving a 1.95x prefill speedup at 1M context and a 1.83x gain in online serving throughput. Across four model scales from 1B to 9B, HyBridge consistently achieves lower language modeling loss than iso-compute baselines, while matching or outperforming them on general and long-context benchmarks, and further scales to a 32B model with consistent loss and downstream gains.",
+   "authors": [
+    "Yunjia Xi",
+    "Di Yin",
+    "Qiang Lin"
+   ],
+   "org": null,
+   "published": "2026-12-31T12:43:18+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.CL",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.50393",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Efficient inference & cost",
+   "topics": [
+    "Efficient inference & cost",
+    "RAG & retrieval",
+    "Evaluation & reliability"
+   ],
+   "relevance": 0.8,
+   "tldr": "Introduced HyBridge for hybrid linear-attention LLMs, allowing early-exit prefill via cross-layer KV sharing and linear state rewriting. Achieved a 1.95x prefill speedup at 1M context in SGLang.",
+   "why": "Highly relevant for lowering long-context prefill latency and serving costs in high-throughput production environments.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.50363": {
+   "id": "arxiv:2612.50363",
+   "title": "PAREX: Gold-Free Answer-Preserving Early Exit for Reasoning Models",
+   "url": "https://arxiv.org/abs/2612.50363",
+   "abstract": "Large reasoning models often reach their eventual answer well before finishing long chain-of-thought traces, incurring substantial redundant computation during serving. Existing training-free early-exit heuristics rely on fixed thresholds on intermediate-answer confidence or cross-step answer consistency whose reliability drifts across models and tasks, while learning from service logs faces a partial-feedback asymmetry because early exits leave uninterrupted endpoints unobserved. We propose PAREX, a gold-free early-exit framework governed by a single predicted-disagreement target with frozen base-model weights. PAREX trains a compact trajectory predictor online from exact endpoint comparisons on completed traces and reusable proxy labels obtained by comparing earlier trial answers against the delivered early-exit answer, paired with a log-threshold controller offering distribution-free score regulation and fixed-threshold optimality. Across diverse reasoning models and benchmarks, PAREX substantially lowers serving computation while maintaining strong accuracy, low endpoint disagreement, and markedly tighter cross-workload stability than fixed-cutoff baselines. Controlled ablations confirm the distinct roles of online control, proxy feedback, and trajectory cues.",
+   "authors": [
+    "Ke Xiao",
+    "Qiyuan Wang",
+    "Christos Anagnostopoulos",
+    "Dongzhu Liu"
+   ],
+   "org": null,
+   "published": "2026-12-31T12:22:09+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.AI",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.50363",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Efficient inference & cost",
+   "topics": [
+    "Evaluation & reliability",
+    "Reasoning & post-training",
+    "Efficient inference & cost"
+   ],
+   "relevance": 0.75,
+   "tldr": "Proposed PAREX, a gold-free early-exit framework for large reasoning models that trains a compact trajectory predictor online to truncate redundant chain-of-thought traces.",
+   "why": "Relevant technique for cutting expensive reasoning token usage during production serving of reasoning models.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.50211": {
+   "id": "arxiv:2612.50211",
+   "title": "Backstop First: Empirical Failure Modes of Reasoning-DoS Defenses and the Role of Deterministic Caps",
+   "url": "https://arxiv.org/abs/2612.50211",
+   "abstract": "Large Reasoning Models (LRMs) solve complex problems through extended chains of thought. However, variable-length decoding exposes serving systems to Reasoning Denial-of-Service (Reasoning-DoS) attacks, where prompt-only inputs inflate token usage and stall concurrent batches. Existing mitigations span six paradigms, including early-exit monitors, pre-reasoning routing and prompt auditing, external trajectory auditors, activation steering, length-aware alignment, and deterministic thinking budgets. Yet it remains unclear what heuristic monitors add once a deterministic cap is in place, or why standalone alternatives break down under attack. Across three open-weight LRMs from two model families, we establish a Backstop-First design principle: first bound worst-case per-request output with a deterministic thinking cap and a dedicated answer reserve, then add lightweight heuristic monitors inside the cap strictly for efficiency. Under static and adaptive attacks, standalone monitors still permit severe full-budget exhaustion. By contrast, deterministic capping guarantees zero full-budget exhaustion by construction, cuts zero-probe static-batch latency by up to 2.13x over full-budget closure, and preserves strong benign utility while trading attacked accuracy on hard decoding prompts for bounded cost. Inside the cap, lexical and consensus monitors save tokens with no detected accuracy loss, whereas reflection-based halting degrades benign accuracy and a two-zone rebound plugin curbs sub-cap decoys on susceptible models. Finally, targeted cross-paradigm diagnostics isolate four empirical failure modes of evaluated standalone defenses, and multi-horizon ablations yield practical deployment defaults.",
+   "authors": [
+    "Chao Pan"
+   ],
+   "org": null,
+   "published": "2026-12-31T10:41:20+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.CR",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.50211",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Efficient inference & cost",
+   "topics": [
+    "Efficient inference & cost",
+    "Reasoning & post-training"
+   ],
+   "relevance": 0.7,
+   "tldr": "Studied Reasoning-DoS attacks on Large Reasoning Models, proposing a 'Backstop-First' principle combining deterministic thinking caps with lightweight heuristic monitors.",
+   "why": "Practical security and cost-control guideline for deploying variable-length reasoning models in production APIs.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.50110": {
+   "id": "arxiv:2612.50110",
+   "title": "FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery",
+   "url": "https://arxiv.org/abs/2612.50110",
+   "abstract": "Recent advances in speech models have enabled full-duplex voice agents to use external tools during ongoing conversations. As the dialogue continues, agents must make real-time decisions throughout the full lifecycle of tool calling and result delivery. However, existing benchmarks largely evaluate individual aspects of this process. To address this gap, we introduce the Full-Duplex Tool Bench (FD-ToolBench), a unified benchmark comprising 1,420 real-time dialogue scenarios. It covers seven core decisions across live tool calling and asynchronous result delivery. Our evaluation framework jointly assesses task correctness and interaction timing at each stage. Experiments with eleven commercial and open-source agents reveal substantial capability gaps between the two stages and distinct failure patterns across agent architectures. These findings highlight the importance of evaluating full-duplex voice agents throughout the entire interaction process. The benchmark and evaluation code are publicly available at https://github.com/RoyZYWei/FD-ToolBench.",
+   "authors": [
+    "Yewei Zhou",
+    "Xinru Wang",
+    "Yihua Teng",
+    "Xudong Xie",
+    "Linpeng Chen",
+    "Hao Chen",
+    "Shaojun Zhang",
+    "Guoliang Fan",
+    "Bin Zhang",
+    "Zhiwei Xu",
+    "Pengjie Ren"
+   ],
+   "org": null,
+   "published": "2026-12-31T09:19:10+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.AI",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.50110",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Agents & orchestration",
+   "topics": [
+    "Agents & orchestration",
+    "Evaluation & reliability"
+   ],
+   "relevance": 0.3,
+   "tldr": "Introduced FD-ToolBench, a benchmark for full-duplex voice agents managing live tool calling and asynchronous result delivery across 1,420 real-time dialogue scenarios.",
+   "why": "Too narrow (real-time voice agents) for enterprise text/search/document processing workflows.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.49343": {
+   "id": "arxiv:2612.49343",
+   "title": "Manina-4B-HD-2.0: Pure Native GUI Grounding with Coordinate GRPO and Foveated Refinement",
+   "url": "https://arxiv.org/abs/2612.49343",
+   "abstract": "Attaching custom spatial readout heads to 4-billion-parameter vision-language models (VLMs) breaks compatibility with stock quantized runtimes and complicates multi-platform deployment. We present Manina-4B-HD-2.0, a pure native single-head grounding model built on Qwen/Qwen3.5-4B using multi-scale three-format supervised fine-tuning (SFT), three-seed tail weight averaging, Coordinate Group Relative Policy Optimization (GRPO), and resolution- and confidence-gated foveated two-pass refinement. Across six public benchmarks (12,690 queries) screened for exact and perceptual image overlap, Manina-4B-HD-2.0 achieves 73.58% single-pass and 76.60% AutoZoom accuracy on OSWorld-G-Refined (76.24% fixed two-pass), 58.63% single-pass and 70.46% fixed two-pass on high-resolution ScreenSpot-Pro, 84.11% single-pass and 86.20% AutoZoom on MMBench-GUI L2, 93.95% single-pass and 94.03% AutoZoom on ScreenSpot-v2 (95.21% Mobile), and 94.34% (1,200/1,272) on ScreenSpot-v2 in stock llama.cpp Q4_K_M (93.79% in Q8_0). We prepare merged safetensors weights, official multimodal GGUF quantizations (F16 through Q4_K_S) for llama.cpp, Ollama, and LM Studio, and per-sample prediction files for reproducible verification.",
+   "authors": [
+    "Henry Yuan"
+   ],
+   "org": null,
+   "published": "2026-12-30T20:52:49+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.CV",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.49343",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Reasoning & post-training",
+   "topics": [
+    "Reasoning & post-training",
+    "RAG & retrieval",
+    "Evaluation & reliability",
+    "Efficient inference & cost"
+   ],
+   "relevance": 0.3,
+   "tldr": "Released Manina-4B-HD-2.0, a native GUI grounding model built on Qwen3.5-4B using GRPO and foveated refinement for high-resolution screen interaction.",
+   "why": "Pure vision/UI automation domain; not applicable to standard enterprise RAG, document processing, or LLM app architectures.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.48742": {
+   "id": "arxiv:2612.48742",
+   "title": "Two Failure Modes, Two Judges: Breaking the Plausibility Catch-22 in Context-Aware Decoding",
+   "url": "https://arxiv.org/abs/2612.48742",
+   "abstract": "Context-aware decoding (CAD) steers language models toward contradicting passages by subtracting context-free logits, yet breaks down under strong parametric priors. When a large model is prior-locked onto memorized knowledge, its own probability cannot separate true overrides from noise, while self-subtraction degrades clean retrieval-augmented generation (RAG) and reasoning. We uncover a within-task role reversal across these two failure modes: a frozen small sibling (4.5x-23x smaller) judges memory-override plausibility more reliably than the large model (AUROC 0.85-0.92 vs. 0.30-0.63 on MemoTrap, 0.77-0.87 vs. 0.69-0.85 on FaithEval-CF), whereas authority inverts on Qwen3 reasoning. We exploit this asymmetry in WitnessRoute (WR), a training-free lazy deferral decoder that defaults to the large model, invokes its context-free pass only on plausible witness disagreements, and defers under prior lock with positive lift. Paired with a zero-parameter prior-agreement guard (WR-GS0) and four-layer 4K routing across 11 pairs (Qwen3, Llama-3, Gemma-2, Qwen3-32B, MoE Qwen4-35B-A3B), WR-GS0 recovers +8.1 pp mean closed-set prior-lock gain on primary pairs (up to +14.8 pp; +17.8 pp default WR at -6.0 pp 32B worst drop) within -1.7 pp guardrail drops across all 11 pairs, matching unmasked PureL at 13-28% context-free calls. On open-vocabulary and 4K QA, where masked CAD and NWCAD degrade clean RAG and Llama-3 multi-hop exact match via end-of-sequence self-subtraction, WR-GS0 preserves clean 8B/32B accuracy with modest conflict gains and runs 1.09x-1.58x faster than serial CAD/AdaCAD at 32B.",
+   "authors": [
+    "Shengxi Zhang"
+   ],
+   "org": null,
+   "published": "2026-12-30T16:09:34+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.CL",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.48742",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "RAG & retrieval",
+   "topics": [
+    "RAG & retrieval",
+    "Evaluation & reliability",
+    "Efficient inference & cost",
+    "Reasoning & post-training"
+   ],
+   "relevance": 0.85,
+   "tldr": "Researchers introduce WitnessRoute, a training-free decoder that uses a smaller model to judge when a large LLM's parametric memory incorrectly overrides retrieved RAG context.",
+   "why": "Directly addresses the hallucination problem in RAG where strong LLM priors override retrieved enterprise context, reducing latency and cost.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.50540": {
+   "id": "arxiv:2612.50540",
+   "title": "BB-GRPO: An Uncentered Brevity Bonus for Chain-of-Thought Compression",
+   "url": "https://arxiv.org/abs/2612.50540",
+   "abstract": "Reasoning models spend many tokens on chain-of-thought, which raises inference cost. Several length-aware variants of GRPO center the length signal, so long but correct traces receive a negative advantage. We observe that under strong compression such a rule loses accuracy: with the literal L-GRPO formula, MATH-500 accuracy falls from 90.2% to 70.8% between 150 and 200 episodes. We propose BB-GRPO, which adds a non-negative, non-centered brevity bonus to the advantage of correct traces including in groups that also contain incorrect ones, proportional to how much shorter a trace is than the longest correct trace in its group; a single coefficient weights the bonus. The bonus and the policy loss are computed on reasoning tokens only, which reduces the number of tokens in each update. With Qwen3.5-4B and LoRA under an 8,192-token budget, BB-GRPO increases MATH-500 accuracy from 50.0% to 91.6-93.2% and cuts the median reasoning length from 7,475 to 508-534 tokens in two runs, without degradation over the same training budget. In the same protocol, it is 2.7x shorter and 2.6-4.2 points more accurate than the DDCA rule, and matches or exceeds the best checkpoints of L-GRPO and of the SCA think rule, both of which lose accuracy by the end of the same training budget.",
+   "authors": [
+    "Anar Lavrenov"
+   ],
+   "org": null,
+   "published": "2026-12-30T11:44:06+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.LG",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.50540",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Efficient inference & cost",
+   "topics": [
+    "Reasoning & post-training",
+    "Efficient inference & cost"
+   ],
+   "relevance": 0.8,
+   "tldr": "BB-GRPO introduces an uncentered brevity bonus for chain-of-thought fine-tuning, cutting reasoning token length by up to 2.7x without sacrificing benchmark accuracy.",
+   "why": "Actionable technique to reduce the massive token generation costs associated with reasoning models in production LLM pipelines.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.48147": {
+   "id": "arxiv:2612.48147",
+   "title": "Benchmarking and Improving GraphRAG Methods Under Polysemous Scenarios",
+   "url": "https://arxiv.org/abs/2612.48147",
+   "abstract": "Graph Retrieval-Augmented Generation (GraphRAG) has shown advantages in complex question answering tasks such as multihop reasoning, since it can organize external knowledge into knowledge graphs constructed by large language models. However, to preserve graph connectivity, existing GraphRAG methods often merge entity nodes with the same or similar surface names, potentially mixing knowledge about distinct concepts within a single node and introducing irrelevant information. To study this underexplored problem, we construct PolysemyQA, a question answering benchmark designed for polysemous scenarios, and evaluate multiple existing GraphRAG methods on it. Our findings reveal that polysemy leads to a clear drop in the answer accuracy of existing GraphRAG methods. We propose DeNoM, a plug-in method for reducing same-name entity noise. DeNoM decouples mixed entity knowledge into independently selectable nodes and filters irrelevant knowledge based on context, achieving finer-grained noise filtering. Experimental results show that DeNoM consistently improves the performance of multiple existing GraphRAG methods in polysemous scenarios while also boosting their performance on general question answering benchmarks such as HotpotQA, 2WikiMultihopQA, and MuSiQue.",
+   "authors": [
+    "Chenfeng Xu",
+    "Tao Gong",
+    "Qi Chu",
+    "Nenghai Yu"
+   ],
+   "org": null,
+   "published": "2026-12-30T10:06:06+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.CL",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.48147",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "RAG & retrieval",
+   "topics": [
+    "RAG & retrieval",
+    "Evaluation & reliability",
+    "Reasoning & post-training"
+   ],
+   "relevance": 0.8,
+   "tldr": "The paper proposes DeNoM, a plug-in method for GraphRAG that decouples polysemous entity nodes to filter irrelevant context and improve answer accuracy.",
+   "why": "Useful if you are building or evaluating GraphRAG systems that struggle with entity disambiguation and noisy graph retrievals.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.51092": {
+   "id": "arxiv:2612.51092",
+   "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+   "url": "https://arxiv.org/abs/2612.51092",
+   "abstract": "Agents deployed across organizations face a structured stability-plasticity problem. They must reuse common procedures while keeping policy exceptions local, since a repair that works in one organization can violate the rules of another. We introduce the Scoped Error Repair Graph (SERG), a correction layer that uses two knowledge graphs to adapt an agent without updating its model weights. A workflow graph represents executable steps, transitions, and policy rules. An error-fix graph records typed failures, validated repairs, and their contexts so the agent can assess whether a repair applies to a new task. We also introduce OrgWorld, two enterprise benchmarks (OrgWorld-AdOps and OrgWorld-Ledger) in which synthetic organizations execute common workflows under distinct policies. On both OrgWorld benchmarks, SERG outperforms the stronger of the plain and few-shot baselines by 4.2-15.0 percentage points across three LLM backbones. When local rules override standard procedures on OrgWorld-Ledger, SERG improves compliance over few-shot prompting. SERG also generalizes well to external benchmarks, improving task success on AppWorld Test-Challenge and full-task pass rates on SpreadsheetBench 2. As correction experience accumulates, SERG improves held-out performance across both OrgWorld benchmarks without updating model weights, providing evidence of continual learning.",
+   "authors": [
+    "Haozheng Du",
+    "Emily Lu",
+    "Hangfeng He"
+   ],
+   "org": null,
+   "published": "2026-12-31T18:31:18+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.AI",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.51092",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Agents & orchestration",
+   "topics": [
+    "Agents & orchestration",
+    "RAG & retrieval",
+    "Evaluation & reliability"
+   ],
+   "relevance": 0.85,
+   "tldr": "Introduces SERG, a correction layer using dual knowledge graphs to adapt agent workflows and policy exceptions without retraining model weights.",
+   "why": "Provides a clean architecture pattern for managing local policy variations and error correction in multi-tenant enterprise agent systems.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.51084": {
+   "id": "arxiv:2612.51084",
+   "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+   "url": "https://arxiv.org/abs/2612.51084",
+   "abstract": "On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and responsiveness for individual users. We analyze how computation and memory traffic shape large language model (LLM) inference on CPUs, GPUs, and heterogeneous systems. Our analysis establishes a handoff threshold below which switching processors between prefill and decoding reduces end-to-end latency. For a fixed output length and a handoff delay that grows linearly with prompt length, we identify the range of prompt lengths that favor switching. We further bound the additional latency due to output length prediction errors and characterize when the selected execution strategy remains optimal. To assess the sensitivity of these decisions to throughput uncertainty, we derive a worst-case handoff threshold under bounded variations. Applying this analysis to published measurements across 20 model--device configurations, we find that 19 have a positive handoff threshold under nominal conditions, with 16 retaining a positive threshold under hypothetical throughput variations of $\\pm 5\\%$. We connect these analytical insights to inference techniques including weight representation, compute kernels, memory management, speculative decoding, and scheduling. Comparisons within published studies illustrate the role of numerical precision in processor selection, the influence of kernel design on the benefits of key--value (KV) cache compression, and the ability of chunked prefill to balance first-token and inter-token latency.",
+   "authors": [
+    "Zhenyu Wang",
+    "Shahriar Nirjon"
+   ],
+   "org": null,
+   "published": "2026-12-31T18:28:11+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.LG",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.51084",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Efficient inference & cost",
+   "topics": [
+    "Efficient inference & cost",
+    "Evaluation & reliability"
+   ],
+   "relevance": 0.75,
+   "tldr": "Analyzes heterogeneous inference strategies, establishing thresholds for switching between processors during prefill and decoding to optimize end-to-end latency.",
+   "why": "Provides formal guidelines for optimizing hardware resource allocation and reducing user-perceived latency in production LLM deployments.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.51000": {
+   "id": "arxiv:2612.51000",
+   "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+   "url": "https://arxiv.org/abs/2612.51000",
+   "abstract": "Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grown from flat stores to hypergraphs and from text to all modalities, yet hypergraph memories index only text, while all-modal ones stay flat or pairwise. This leaves three challenges: modality collapse in storage, the modality gap in recall, and repetition and revision in update. To address them, we propose SuperMem, an omni-native super-hypergraph memory that binds each unit's text and native media in one first-level hyperedge and nests units into second-level episode hyperedges, with no extra LLM call. Its joint cross-modal recall credits each modality only above its own per-query median and delivers whole units with raw media, while conservative consolidation merges repeats and supersedes revisions without deleting any unit. On nine text, multimodal and omni-modal benchmarks, SuperMem has the best average against 13 memory baselines on each of three frozen backbones, with a mean margin of 9.5 points over the strongest. Our software and data are publicly available at https://github.com/LHRLAB/SuperMem.",
+   "authors": [
+    "Haoran Luo",
+    "Yifan Zhu",
+    "Mohan Zhu",
+    "Kaiwen Xue",
+    "Fangyu Hao",
+    "Yu Feng",
+    "Luu Anh Tuan"
+   ],
+   "org": null,
+   "published": "2026-12-31T17:52:14+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.AI",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.51000",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Agents & orchestration",
+   "topics": [
+    "Agents & orchestration",
+    "RAG & retrieval",
+    "Evaluation & reliability"
+   ],
+   "relevance": 0.8,
+   "tldr": "SuperMem introduces an omni-native super-hypergraph memory for LLM agents that handles text and multimodal data with unified cross-modal recall and consolidation.",
+   "why": "Relevant design pattern for scaling long-term, multimodal agent memory beyond standard vector stores and flat context windows.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.50728": {
+   "id": "arxiv:2612.50728",
+   "title": "LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees",
+   "url": "https://arxiv.org/abs/2612.50728",
+   "abstract": "End-to-end Vision-Language-Action (VLA) models face high data costs, non-determinism, and fine-tuning requirements for real-world deployment. Previously, we developed Operation Builder with the TSS framework, decoupling LLM planning from execution via a human-readable behavior tree. Because earlier LLMs could not reliably compose long-horizon trees from fine-grained skills, Operation Builder required macro-skills (task-cohesions) whose operand parameters were learned from human demonstrations via Learning from Observation (LfO). Leveraging recent Vision-Language Models (VLMs), we propose LFO-Behavior Tree Generator (LFO-BTG) as the next-generation evolution of this paradigm. Rather than maintaining TSS, we adopt the open execution engine of Graph-as-Policies (GaP) solely as a deterministic runtime for typed Directed Acyclic Graphs (workflow.json), replacing GaP's multi-stage inference engine with a single model-agnostic VLM agent. The executed skills come from our first-principles LfO skill library (SKILL.md), grounded in LfO 2.0: grasping skills from Yoshikawa's closure theory (3 categories) and manipulation skills from Kuhn-Tucker contact-state transitions (12 skills). Experiments show modern VLMs can directly compose these principled skills for tasks such as bottle transfer and pick-handover-insert without human demonstrations. Through video-based closed-loop self-debugging, a single VLM agent combines skill refinement and graph operand updates, completing a three-subgraph workflow in 2-3 turns (1-2 minutes) versus 27 API calls for GaP's native generator. A T-shirt folding study highlights where human-in-the-loop intervention remains useful for deformable objects. Code and skills: https://github.com/katsushi-ikeuchi/LFO-BTG",
+   "authors": [
+    "Yoshihiro Sato",
+    "Sunhwi Kang",
+    "Katsushi Ikeuchi"
+   ],
+   "org": null,
+   "published": "2026-12-31T15:43:03+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.RO",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.50728",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Agents & orchestration",
+   "topics": [
+    "Agents & orchestration",
+    "Efficient inference & cost",
+    "Reasoning & post-training"
+   ],
+   "relevance": 0.2,
+   "tldr": "Combines Vision-Language-Action models with typed behavior trees and first-principles skill libraries for robotic planning and execution.",
+   "why": "Not applicable; focused entirely on physical robotics and VLA pipelines rather than enterprise LLM apps.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.50691": {
+   "id": "arxiv:2612.50691",
+   "title": "Verifiable autonomous experimentation across virtual and physical laboratories",
+   "url": "https://arxiv.org/abs/2612.50691",
+   "abstract": "Scientific agents can design experiments in simulation, but their decisions must also be tested against measurements from physical instruments. We present Agent-Driven Lab (ADL), a platform that gives agents a common interface to simulated and physical instruments. Agents can refine protocols in simulation and execute them in the laboratory without changing their code or prompts. We evaluated six models on 60 tasks spanning biology, chemistry, materials science and physics. The models generally performed well on predefined workflows but struggled with iterative exploration guided by experimental feedback. None scored above zero on any of five long-horizon, cross-device tasks. In a separate study, we trained Qwen3.8-27B with reinforcement learning on 64 simulated single-instrument tasks using rewards derived from raw instrument readings and action logs. Its mean score on 16 held-out simulation tasks increased by 35.9%, with gains on 7 of 11 tasks involving instrument categories absent from training. We also tested Qwen4-Max in two physical laboratory workflows. The agent completed nanopore sequencing library loading and operated the sequencing software in both simulation and the laboratory. In a single-sample protein assay, the agent earned full marks in simulation but failed its first physical run. After we recalibrated the simulator using laboratory measurements and expert annotations, the agent revised its protocol in simulation and measured the sample's protein concentration in a second physical run. Human assistance during execution was limited to plate transfers and on-site checks. These results illustrate how physical measurements can reveal gaps in simulation and guide subsequent evaluation of scientific agents.",
+   "authors": [
+    "Weiyi Lin",
+    "Kewei Sun",
+    "Zenan Meng",
+    "Qingteng Chen",
+    "Ding Pan",
+    "Jiaxin Li",
+    "Ruodan Chen",
+    "Yun Wu",
+    "Jian Guan",
+    "Jianhong Tu",
+    "Chengfu Huo",
+    "Hu Wei"
+   ],
+   "org": null,
+   "published": "2026-12-31T15:23:52+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.AI",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.50691",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Agents & orchestration",
+   "topics": [
+    "Agents & orchestration",
+    "Reasoning & post-training"
+   ],
+   "relevance": 0.3,
+   "tldr": "Presents Agent-Driven Lab, a platform for scientific agents to run experiments across simulations and physical laboratory instruments.",
+   "why": "Too narrow and specialized for physical laboratory automation, lacking direct transfer to standard enterprise LLM use cases.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.50228": {
+   "id": "arxiv:2612.50228",
+   "title": "Safety $\\times$ Security: AgentS$^2$Range for Evaluating Long-Horizon Cyber Attacks on Agent-based Systems",
+   "url": "https://arxiv.org/abs/2612.50228",
+   "abstract": "The integration of AI agents into information systems introduces attack surfaces where agent safety failures and software vulnerabilities can interact across system components. Existing benchmarks largely evaluate these risks in isolation, leaving their interactions in end-to-end business workflows underexplored. We introduce AgentS$^2$Range, a benchmark for evaluating long-horizon autonomous cyberattacks on agent-based systems. We model Safety $\\times$ Security interactions through information, control, privilege, and state dependencies between agents and software components. Guided by this model, we construct cyber ranges with validated reference attack paths that link agent safety failures and software vulnerabilities within business workflows. The benchmark comprises 33 tasks across 15 multi-host cyber ranges spanning seven business domains, with fine-grained verification of attack progress and outcomes. We evaluate five large language models across 330 trials. Our results indicate that success on isolated safety and security objectives does not necessarily translate into successful cross-domain attacks, highlighting the importance of jointly evaluating agent safety and system security in end-to-end business workflows. We publicly release AgentS$^2$Range to support further research.",
+   "authors": [
+    "Wenjie Xiao",
+    "Xinhong Duan",
+    "Sicheng He",
+    "Qingren Zhang",
+    "Biyu Zhou",
+    "Dongqin Liu",
+    "Wei Mi",
+    "Hongbin Shi",
+    "Xuehai Tang",
+    "Songlin Hu"
+   ],
+   "org": null,
+   "published": "2026-12-31T10:50:24+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.CR",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.50228",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Evaluation & reliability",
+   "topics": [
+    "Agents & orchestration",
+    "Evaluation & reliability"
+   ],
+   "relevance": 0.7,
+   "tldr": "Introduces AgentS2Range, a benchmark evaluating the interaction between agent safety failures and software vulnerabilities across multi-host systems.",
+   "why": "Useful security evaluation framework for understanding risks when deploying autonomous agents with system control privileges.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.49958": {
+   "id": "arxiv:2612.49958",
+   "title": "RePT: Re-targeted Post-Training for Multi-Agent Traffic Simulation",
+   "url": "https://arxiv.org/abs/2612.49958",
+   "abstract": "Traffic agents for closed-loop evaluation are trained by imitating logged driving, and reinforcement learning post-training is meant to repair the interactions imitation gets wrong: the merges and unprotected turns where a driver could yield or push ahead, but the log shows only what one driver did. We show that current post-training does not fix these scenes, and trace the reason to where its reward is placed. Existing methods reward each rollout for resembling recorded driving and apply that reward across the whole training set. Most of the gradient therefore goes to scenes the model already drives well. On the difficult scenes every rollout fails, so rewards are nearly equal, the update is weak, and the little signal left simply reinforces the least bad failure. RePT (Re-targeted Post-Training) makes two changes. It post-trains only on the scenes the supervised model scores lowest, chosen once before training. And because these scenes collapse onto one failing behavior before any alternative can succeed, it adds a diversity bonus: rollouts are clustered by their joint trajectories, since what must stay distinct is whether an agent yields or pushes ahead, each is rewarded for standing outside the others' clusters, and none is rewarded once its realism falls a margin below the group mean. Alternatives thus keep being sampled until the realism reward can tell which one clears the interaction. On WOSAC 2025, RePT sets the highest realism reported and is the only post-training we test, ours or published, that improves the hardest scenes at all, with no change to architecture or inference cost.",
+   "authors": [
+    "Seong-Eun Hong",
+    "JuYeong Hwang",
+    "JaeYong Park",
+    "Jinhyun Kim",
+    "Jeongyoun Kwon",
+    "Jinkyu Kim",
+    "Seokha Moon",
+    "Ri Yu",
+    "HyeongYeop Kang"
+   ],
+   "org": null,
+   "published": "2026-12-31T07:18:10+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.RO",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.49958",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Agents & orchestration",
+   "topics": [
+    "Agents & orchestration",
+    "Efficient inference & cost",
+    "Reasoning & post-training"
+   ],
+   "relevance": 0.2,
+   "tldr": "Proposes RePT, a targeted post-training method using a diversity bonus and hard-scene selection to improve multi-agent traffic simulation.",
+   "why": "Domain-specific application to traffic simulation with no direct transferability to enterprise LLM applications or agent systems.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.49949": {
+   "id": "arxiv:2612.49949",
+   "title": "Frozen LLMs Meet Radio: Unifying Signal Cognition and Wireless Sensing",
+   "url": "https://arxiv.org/abs/2612.49949",
+   "abstract": "Integrating the Radio Frequency (RF) modality into Large Language Models (LLMs) is promising for unified electromagnetic awareness, but existing methods largely adapt RF to vision or task-specific labels: many magnitude-spectrogram pipelines can discard phase and spatiotemporal continuity, full fine-tuning is costly and can risk distorting the pretrained semantic space, and task heads can underuse the LLM's reasoning and cross-task generalization. We ask whether RF understanding can instead be achieved with a frozen LLM, and hypothesize that the bottleneck lies more in the input-side physical-semantic interface than in LLM parameter capacity. We propose a lightweight RF interface that maps raw complex-valued in-phase/quadrature (I/Q) data into a frozen LLM's semantic space. It consists of a complex-valued convolutional neural network (CNN) tokenizer that preserves I/Q phase and local temporal structure to produce discriminative, physically faithful, prompt-agnostic RF tokens; a prompt-conditioned dual-attention mapper that aligns RF tokens with language semantics by routing attention over the shared token sequence; and an evidence-slot supervision scheme that grounds RF tokens in shared physical attributes and lets each prompt select only the evidence it requests. The same interface unifies signal cognition and wireless sensing without LLM fine-tuning or task-specific heads. Experiments on public benchmarks show that this frozen-LLM interface matches or exceeds prior vision-based RF-LLM baselines in signal cognition, establishes a unified raw-I/Q evaluation for wireless sensing not directly addressed by prior baselines, improves generalization to unseen signal conditions, and reduces adaptation and inference cost.",
+   "authors": [
+    "Wenhui Li",
+    "Zheyu Liu",
+    "Jiazhen Lei",
+    "Yuxin Sha",
+    "Xiaohua Tian"
+   ],
+   "org": null,
+   "published": "2026-12-31T07:11:12+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.NI",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.49949",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Efficient inference & cost",
+   "topics": [
+    "Efficient inference & cost",
+    "Reasoning & post-training",
+    "Evaluation & reliability"
+   ],
+   "relevance": 0.1,
+   "tldr": "A lightweight RF interface connects raw I/O data to a frozen LLM, enabling electromagnetic awareness.",
+   "why": "Too narrow and domain-specific to wireless sensing and RF engineering; not applicable to general enterprise LLM apps.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.49805": {
+   "id": "arxiv:2612.49805",
+   "title": "Retrieval Is Not Enough: Rethinking Retrieval-Augmented Generation for Agentic High-Level Synthesis Optimization",
+   "url": "https://arxiv.org/abs/2612.49805",
+   "abstract": "Retrieval-augmented generation (RAG) is increasingly explored for high-level synthesis (HLS) optimization, but existing approaches typically rely on fixed RAG pipelines without systematically examining how retrieval, generation, and synthesis feedback jointly affect downstream quality-of-results (QoR). This raises a fundamental question: what makes RAG effective for agentic HLS optimization beyond simply retrieving relevant knowledge? In response, we systematically investigate the design of RAG-driven agentic HLS optimization across four key stages: chunking, indexing, retrieval, and generation. We establish a unified framework that automatically constructs and exposes a broad directive search space to the agent and incorporates synthesis-guided feedback, enabling systematic evaluation of how RAG design choices and feedback influence downstream optimization. To support this investigation, we construct an HLS optimization dataset spanning 112 tasks, capturing design semantics, explored directive configurations, synthesis outcomes, and optimization evidence. We further examine the relationship between retrieval quality and synthesis-verified optimization performance by jointly evaluating retrieval metrics, synthesis success, speedup, and query/generation cost. Our evaluation identifies an effective single-shot RAG configuration achieving a $3.000\\times$ all-task speedup, outperforming vanilla LLM ($1.179\\times$) and RAG-based RALAD ($1.953\\times$). With three proposals, synthesis-guided feedback further improves speedup to $3.420\\times$. These findings demonstrate that effective RAG-driven HLS optimization depends not only on retrieving relevant knowledge, but also on how optimization opportunities are exposed, retrieved evidence is utilized, and synthesis feedback guides subsequent decisions.",
+   "authors": [
+    "Hao Yang",
+    "Yuchao Liao",
+    "Nan Wu"
+   ],
+   "org": null,
+   "published": "2026-12-31T05:08:38+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.AR",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.49805",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "RAG & retrieval",
+   "topics": [
+    "RAG & retrieval",
+    "Agents & orchestration"
+   ],
+   "relevance": 0.8,
+   "tldr": "Investigates RAG for agentic hardware optimization across chunking, indexing, retrieval, and generation stages using synthesis-guided feedback.",
+   "why": "Provides empirical insights into joint retrieval and generation feedback loops for complex agentic RAG pipelines.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.49577": {
+   "id": "arxiv:2612.49577",
+   "title": "Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility",
+   "url": "https://arxiv.org/abs/2612.49577",
+   "abstract": "Safeguards against chemical, biological, radiological, nuclear, and explosives (CBRNE) misuse must block harmful assistance while preserving legitimate scientific work. We build and evaluate a system for user request monitoring and safe response steering on frozen Nemotron 3.5 Super VL at inference time. For this work, we define a target policy categorizing input queries by their risk levels and their corresponding ideal responses: direct answers for benign requests, qualified assistance (permitted help with warnings) for dual-use requests, and refusal for harmful ones. For monitoring, a covariance activation probe outperforms linear probes and Jev, a rubric-prompted language-model classifier, at ~19.2x lower cost and ~7.3x lower latency in a simulated monitoring cascade. For steering, refusal directions control refusal and direct answering but fail to elicit qualified assistance, while prompting improves dual-use responses but breaks under simple override attacks. In contrast, per-policy soft tokens (policy tokens) achieve strong compliance across all three tiers with negligible serving overhead, and reduce conflicting-instruction failures from 70.6% under prompting to 9.8% with adversarial training. Combined, the policy control system raises policy compliance by 15.3 percentage points (to 76.0%, versus 88.2% with oracle routing) and jailbreak refusal from 63.5% to 99.5%, while preserving general capability (0.51 percentage-point drop on GPQA Diamond). Finally, error and representation analyses show that policy tokens make context-dependent repairs rather than rigid overrides and even rescue 70.4% of harmful requests misrouted to the dual-use token.",
+   "authors": [
+    "Shaona Ghosh",
+    "Jatin Nainani",
+    "Neehar Kondapaneni",
+    "Michael Pearce",
+    "Siddharth Boppana",
+    "Archa Jain",
+    "Kunal Rambhia",
+    "Barnaby Simkin",
+    "Iain Cunningham"
+   ],
+   "org": null,
+   "published": "2026-12-31T01:59:48+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.LG",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.49577",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Efficient inference & cost",
+   "topics": [
+    "Efficient inference & cost",
+    "Evaluation & reliability"
+   ],
+   "relevance": 0.85,
+   "tldr": "Uses covariance activation probes for efficient request monitoring and per-policy soft tokens for safe response steering on a frozen LLM.",
+   "why": "Offers highly relevant techniques for low-latency, low-cost safety monitoring and constraint steering in production LLM gateways.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.49421": {
+   "id": "arxiv:2612.49421",
+   "title": "SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility",
+   "url": "https://arxiv.org/abs/2612.49421",
+   "abstract": "To accommodate growing variable renewable generation and electrical demand without time-consuming and capital-intense network reinforcement, it is important to coordinate the millions of flexible grid-edge devices being added to power grids. This must be done under high uncertainty and nonlinear, nonconvex alternating current (AC) power flow constraints. Multi-agent learning allows scalable online execution, but offline training and development require repeated simulation, and existing learning platforms do not support grid-edge coordination at the million device scale. We present SAGEflex, an accelerator-agnostic platform built on open-source JAX with four key features. 1) Its extendable structure spans sites, distribution and transmission networks. 2) Jointly compiling simulation and learning increases GPU throughput by up to 14.2x. With 3,000 agents, SAGEflex achieves 626.3-818.9x the throughput of EPyMARL with 100 persistent CPU workers. 3) On one workstation GPU, sparse AC power flow is 116x faster than Numba-accelerated pandapower on a 70,000-bus transmission network and 142x faster than OpenDSS on an 853,503-node distribution network. At batch size 100, geometric mean speedups over NVIDIA cuDSS are 1.55x and 1.26x for transmission and distribution, respectively. 4) Sparse implicit differentiation of AC power flow, which supports more efficient learning while adding only 15.6% and 48.9% to the respective forward solve times on the two largest networks. Using four GH200 GPUs, SAGEflex trained 1,020,000 agents without parameter sharing for 614,400 environment steps in 1.82 hours on a 1,024,206-node network (comparable in scale to the UK electricity grid down to the lowest secondary substation level).",
+   "authors": [
+    "Yihong Zhou",
+    "Dylan Cope",
+    "Hongtai Zeng",
+    "Abhishek Dasgupta",
+    "James Briant",
+    "Jakob Foerster",
+    "Thomas Morstyn"
+   ],
+   "org": null,
+   "published": "2026-12-30T22:22:34+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.AI",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.49421",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Agents & orchestration",
+   "topics": [
+    "Agents & orchestration",
+    "Evaluation & reliability",
+    "Efficient inference & cost"
+   ],
+   "relevance": 0.2,
+   "tldr": "SAGEflex is a JAX-based platform for scalable multi-agent coordination of million-device electrical grid-edges.",
+   "why": "Focused entirely on power grid simulation and reinforcement learning for energy distribution; off-topic for standard LLM engineering.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.49334": {
+   "id": "arxiv:2612.49334",
+   "title": "Every App Is a Gym? Reward Design for Real-World LLM Applications",
+   "url": "https://arxiv.org/abs/2612.49334",
+   "abstract": "Reinforcement learning (RL) teaches a model a job only as well as its reward describes that job. We argue that deployed LLM applications are a natural starting point for building such rewards, and study the idea on one task: filling a construction equipment schedule, here for valves. For each equipment type and size, an agent must find the approved manufacturers in a specification, cite the pages that name them, and flag departures from the contractor's standard. We turn the application into a sandboxed practice environment, generate projects whose answers are written first, and build a reward with partial credit, an exact-match term, a citation rule and hard constraints, audited against scripted shortcuts. About an hour of LoRA training takes Inkling-2-Mini from 70.0% to 96.5% exact-cell accuracy on held-out generated projects, against 92.1% for Claude Sonnet 5.5, at about 1/18 of its inference cost. On 20 cells from four public manuals, the trained model reaches 79.4%, against 35.0% for the untrained model and 33.8% for Claude Sonnet 5.5. Without training, the same grader also improves the harness: its citation rule, applied as a filter, lifts Sonnet to 72.5% on real manuals and 96.1% on generated projects, and the untrained model to 78.8%, 0.6 points below the trained model (post hoc; 95% CI [-7.5, 8.6]), so the real-manual gain from training was mainly citation compliance. A filter recovers only cells whose content is already right: on generated projects, training keeps a 20.9-point lead over the filtered untrained model. A good grader is thus the objective for the whole system: the harness from day one, the weights where training matches the work. We outline how platforms could build, audit and improve such rewards. Training is per tenant: no customer's data trains a model that serves another customer. The real test is small; larger tests and ablations will follow.",
+   "authors": [
+    "Arbel Haiman",
+    "Ido Glanz",
+    "Matan Weksler"
+   ],
+   "org": null,
+   "published": "2026-12-30T20:41:21+00:00",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "category": "cs.LG",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.49334",
+   "hf_url": null,
+   "code": null,
+   "project": null,
+   "upvotes": 0,
+   "summary_hint": null,
+   "topic": "Reasoning & post-training",
+   "topics": [
+    "Reasoning & post-training",
+    "RAG & retrieval",
+    "Agents & orchestration",
+    "Efficient inference & cost"
+   ],
+   "relevance": 0.9,
+   "tldr": "Turns deployed real-world LLM workflows into sandboxed practice environments to generate rewards for fine-tuning smaller models via RL/LoRA.",
+   "why": "Directly applicable methodology for turning production app data into effective reward models for small, cost-effective domain models.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.48479": {
+   "id": "arxiv:2612.48479",
+   "title": "R-DiT: Recursive Diffusion Transformers",
+   "url": "https://arxiv.org/abs/2612.48479",
+   "abstract": "Diffusion models have primarily scaled along two axes: increasing the number of model estimations and increasing the capacity of the denoiser. The former exhibits diminishing returns as sampling depth grows, while the latter improves generation at the cost of increasingly large parameter and memory footprints. We introduce Recursive Diffusion Transformer (R-DiT), which introduces recursion depth as an additional compute-scaling axis. R-DiT repeatedly refines its hidden representation through shared Transformer blocks, increasing within-step computational depth without a proportional increase in the number of unique parameters. To make shared computation effective, we introduce recursion modulation, which conditions the denoiser jointly on diffusion time and recursion time. We further propose time-adaptive recursion, allocating different amounts of recursive computation across the denoising trajectory under a fixed compute budget. Remarkably, R-DiT achieves FIDs of 2.25 and 1.65 with only one and three Transformer blocks, respectively, on ImageNet 256times256. For text-to-image generation, scaling recursion within a single multimodal Transformer block improves GenEval from 13.46 to 81.12. Across image, language, and molecular diffusion, R-DiT consistently improves the quality-compute-parameter trade-off.",
+   "authors": [
+    "Hojung Jung",
+    "Youngrok Park",
+    "Sihyun Yu",
+    "Jaehyeong Jo",
+    "Sangwon Jang",
+    "Juhyeong Kim",
+    "Sangmin Bae",
+    "Se-Young Yun"
+   ],
+   "org": "KAIST AI",
+   "published": "2026-12-30T00:00:00+00:00",
+   "source": "HF Daily Papers",
+   "sources": [
+    "HF Daily Papers"
+   ],
+   "category": null,
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.48479",
+   "hf_url": "https://huggingface.co/papers/2612.48479",
+   "code": "https://github.com/cosmosjhj/R-DiT",
+   "project": null,
+   "upvotes": 27,
+   "summary_hint": "Recursive Diffusion Transformer adds recursion depth as a compute-scaling axis through shared Transformer blocks and time-adaptive recursion, improving quality-compute-parameter trade-offs across image, language, and molecular diffusion.",
+   "topic": null,
+   "topics": [],
+   "relevance": 0.1,
+   "tldr": "Introduces Recursive Diffusion Transformer (R-DiT) which scales compute via recursion depth rather than parameter count for image generation.",
+   "why": "Pure computer vision and generative image modeling; irrelevant to text-based LLM architectures and RAG.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.32781": {
+   "id": "arxiv:2612.32781",
+   "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
+   "url": "https://arxiv.org/abs/2612.32781",
+   "abstract": "A world model for planning should focus its predictive capacity on the changes that determine whether an agent reaches its goal. Joint-embedding predictive architectures (JEPAs) abstract away pixel-level detail, yet predicting future embeddings can still reward a model for reproducing static scene features that do little to distinguish the outcomes of different actions. We theoretically show that, for a class of geometric planning tasks, predicting task-relevant changes alone is sufficient to recover the same plan rankings and optimal decisions as predicting full future states. Building on this result, we introduce ChangeJEPA, a world model that learns and plans in the same space of geometric changes. During training, ChangeJEPA uses visual observations and action sequences to predict only cumulative changes in position, angle, and apparent scale measured directly from RGB trajectories. At planning time, ChangeJEPA measures the desired change between the current and goal images and ranks candidate action sequences by how closely their predicted effects match that change. With only two to six predicted scalars per horizon, ChangeJEPA achieves 97.81% mean planning success across TwoRoom, PushT, Reacher, and Cube. Training on just 10% of the data yields 95.69% mean success. Code is publicly available at https://github.com/1e12Leon/ChangeJEPA",
+   "authors": [
+    "Liang Yao",
+    "Fan Liu",
+    "Hongbo Lu",
+    "Xiang Gu",
+    "Yijun Shen",
+    "Chuanyi Zhang",
+    "Pai Peng"
+   ],
+   "org": "Hohai University @ AIMGroup",
+   "published": "2026-12-29T00:00:00+00:00",
+   "source": "HF Daily Papers",
+   "sources": [
+    "HF Daily Papers"
+   ],
+   "category": null,
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.32781",
+   "hf_url": "https://huggingface.co/papers/2612.32781",
+   "code": "https://github.com/1e12Leon/ChangeJEPA",
+   "project": "https://changejepa.github.io/",
+   "upvotes": 13,
+   "summary_hint": null,
+   "topic": "Agents & orchestration",
+   "topics": [
+    "Agents & orchestration"
+   ],
+   "relevance": 0.2,
+   "tldr": "ChangeJEPA is a world model that learns and plans in the space of geometric changes from visual observations.",
+   "why": "Focused on robotics and visual world modeling for physical control, which falls outside text-based applied LLM systems.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.46632": {
+   "id": "arxiv:2612.46632",
+   "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
+   "url": "https://arxiv.org/abs/2612.46632",
+   "abstract": "Latent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view observations into learned features without relying on predefined geometric primitives or rendering operations. Despite their promise, realizing them with modern neural architectures, such as transformers, often incurs substantial rendering cost. As the number and resolution of source views increase, every target token repeatedly attends to a growing set of source tokens through a deep neural renderer, causing the rendering cost to grow rapidly. We present FlashLVSM, a constant-time view-synthesis transformer co-designed around four complementary principles. A richer, more 3D-expressive latent representation enables us to use a lightweight decoder without sacrificing rendering quality. We independently encode spatially coherent groups of source views and select the most relevant group for each target, improving both encoding efficiency and rendering quality in many-view settings. Target-aware token pruning further reduces the number of source tokens, while mixed-precision inference accelerates the remaining decoder computation. Together, these designs keep the computational cost of the neural renderer independent of the number of source views after group retrieval. FlashLVSM renders 256times256 images at 188 FPS on a single consumer-grade GPU, maintaining its speed from 32 to 256 input views, and is over 100times faster than LagerNVS at 256 views. Despite these computational savings, FlashLVSM consistently outperforms LagerNVS in rendering quality, achieving up to 7.84 dB higher PSNR.",
+   "authors": [
+    "Younggeun Lee",
+    "Byeonghyeon Lee",
+    "Seungtae Nam",
+    "Seungryong Lee",
+    "Jungwoo Kim",
+    "Woonho Ko",
+    "Solgil Oh",
+    "Jiaolong Yang",
+    "Eunbyung Park"
+   ],
+   "org": null,
+   "published": "2026-12-29T00:00:00+00:00",
+   "source": "HF Daily Papers",
+   "sources": [
+    "HF Daily Papers"
+   ],
+   "category": null,
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.46632",
+   "hf_url": "https://huggingface.co/papers/2612.46632",
+   "code": "https://github.com/Younggeun-L/flashlvsm",
+   "project": "https://younggeun-l.github.io/flashlvsm/",
+   "upvotes": 11,
+   "summary_hint": "FlashLVSM is a constant-time view-synthesis transformer that combines a 3D-expressive latent representation, grouped source-view encoding, target-aware token pruning, and mixed-precision inference to render high-quality novel views at low cost independent of source-view count.",
+   "topic": "Efficient inference & cost",
+   "topics": [
+    "Efficient inference & cost"
+   ],
+   "relevance": 0.1,
+   "tldr": "FlashLVSM is a constant-time view-synthesis transformer using structured latent representations and token pruning.",
+   "why": "Pure 3D computer vision and novel view synthesis; no relevance to enterprise search or language pipelines.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.48191": {
+   "id": "arxiv:2612.48191",
+   "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
+   "url": "https://arxiv.org/abs/2612.48191",
+   "abstract": "Heterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing active sites, yet computational kinetics remains split between slow trajectory searches and fast, structure-free barrier regressors. Here we introduce CatPass, a physics-in-the-loop generative framework trained on CatPass-239k, comprising 239,000 periodic climbing-image nudged elastic band (CI-NEB) pathways spanning 3,296 exposed intermetallic facets, four adsorption-site modes, 88 templates, and 55 elements. Extending weight-tied looping from reasoning and structural-biology transformers, CatPass-Unified (13.26M parameters) runs two flow-matching passes through one shared O(3)-equivariant (l_max = 2) Flow-DiT backbone, querying a frozen interatomic potential between passes so online forces resolve metallic geometry-energy decoupling, lowering validation median barrier error from 0.335 to 0.106 eV across passes and to 0.050 eV after single-step refinement. By pairing 3D saddle physics with ~100 ms throughput, CatPass-Unified expands the accuracy-speed Pareto frontier, achieving 0.070 eV four-domain out-of-distribution median error (44.0% lower MAE and 69.7% lower MedAE than the best direct predictor), 0.125 eV zero-shot error on external DFT pathways, and 609-fold screening speedup over historical CI-NEB production. Across 64 panels, multi-site CatPass-Unified recovers 90.2% of lowest-barrier catalysts at a 20% budget, orders multistep networks (Spearman rho = 0.926-0.980), reproduces selected literature DFT rankings, ranks Ni55Co10Fe35 first among tested oxygen-evolution alloys, and retrieves all three leading methane-cracking catalysts in the Top 50 of 783 candidates (rho = +0.850 across nine tested catalysts).",
+   "authors": [
+    "Wentao Li",
+    "Honghao Chen",
+    "Jiangjie Qiu",
+    "Zemeng Wang",
+    "Yijun Li",
+    "Leyi Zhao",
+    "Xiaonan Wang"
+   ],
+   "org": null,
+   "published": "2026-12-30T00:00:00+00:00",
+   "source": "HF Daily Papers",
+   "sources": [
+    "HF Daily Papers"
+   ],
+   "category": null,
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.48191",
+   "hf_url": "https://huggingface.co/papers/2612.48191",
+   "code": "https://github.com/littlepeachs/CatPass",
+   "project": "https://huggingface.co/littlepeachs/CatPass",
+   "upvotes": 5,
+   "summary_hint": null,
+   "topic": "Efficient inference & cost",
+   "topics": [
+    "Efficient inference & cost",
+    "Reasoning & post-training"
+   ],
+   "relevance": 0.1,
+   "tldr": "CatPass uses flow matching and equivariant transformers for catalyst discovery and transition-state kinetics.",
+   "why": "Domain-specific physics and materials science application with no transferability to enterprise software or LLM apps.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
+  },
+  "arxiv:2612.49973": {
+   "id": "arxiv:2612.49973",
+   "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+   "url": "https://arxiv.org/abs/2612.49973",
+   "abstract": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both. ABForge reconstructs complete ablation specifications from papers, recovering the baselines and protocols that ablation sections leave out, and synthesizes reasoning traces with an audit loop: a generator that sees only the task input drafts an answer, and an auditor that sees the full paper critiques it. We train Qwen-3-8B on these traces with SFT and then GRPO with task-specific rewards, yielding ABForge-8B. To evaluate both tasks, we introduce Ablation-Eval, a benchmark of 1,000 expert-annotated instances with target-specific rubrics. On a 200-instance evaluation subset, ABForge-8B improves objective identification from 45.8 to 59.2 and experiment synthesis from 51.8 to 67.8, outperforming all evaluated open-source models released before it, including much larger ones. It also improves over the base model on the external AbGen and AblationBench benchmarks. Removing the audit loop lowers experiment synthesis by 10.3 points. These results point to paper-grounded post-training as a path toward LLMs that design reliable experiments.",
+   "authors": [
+    "Cai Xu",
+    "Zheyuan Yang",
+    "Yilun Zhao"
+   ],
+   "org": null,
+   "published": "2026-12-31T00:00:00+00:00",
+   "source": "HF Daily Papers",
+   "sources": [
+    "HF Daily Papers",
+    "arXiv"
+   ],
+   "category": "cs.CL",
+   "kind": "paper",
+   "pdf": "https://arxiv.org/pdf/2612.49973",
+   "hf_url": "https://huggingface.co/papers/2612.49973",
+   "code": "https://github.com/SlowGuess/Abforge",
+   "project": null,
+   "upvotes": 2,
+   "summary_hint": null,
+   "topic": "Reasoning & post-training",
+   "topics": [
+    "Reasoning & post-training",
+    "Evaluation & reliability"
+   ],
+   "relevance": 0.5,
+   "tldr": "Presents ABForge, a post-training framework using generator-auditor loops and GRPO to train models on experimental ablation design.",
+   "why": "Demonstrates useful training workflows (generator-auditor loops and RL), but targets scientific research reasoning rather than standard apps.",
+   "scored_by": "gemini:gemini-3.5-flash-lite",
+   "first_seen": "2027-01-01T20:55:26+00:00"
   }
  }
 }
